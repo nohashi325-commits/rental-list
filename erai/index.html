@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fff8ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="えらいログ">
+<title>えらいログ</title>
+<style>
+:root{
+  --bg:#fff8ef; --card:#ffffff; --ink:#2b2420; --sub:#8a7d73; --line:#efe4d8;
+  --accent:#ff7a45; --accent2:#ffb648; --good:#2fb37a; --shadow:0 2px 10px rgba(80,50,20,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1c1816;--card:#27211e;--ink:#f4ece4;--sub:#a99a8e;--line:#3a312c;--shadow:none}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+  padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom));}
+main{max-width:520px;margin:0 auto;padding:16px}
+h1{font-size:15px;color:var(--sub);font-weight:600;margin:4px 0 12px}
+h2{font-size:15px;margin:22px 0 10px}
+.card{background:var(--card);border-radius:18px;padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 10px;width:100%}
+.btn{background:var(--accent);color:#fff;border-radius:12px;padding:11px 16px;font-weight:700}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.btn.small{padding:7px 12px;font-size:14px}
+.row{display:flex;gap:8px;align-items:center}
+.muted{color:var(--sub);font-size:13px}
+
+/* hero */
+.hero{display:flex;gap:16px;align-items:center}
+.ring{position:relative;width:118px;height:118px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .num b{font-size:30px;line-height:1}
+.ring .num span{font-size:11px;color:var(--sub);margin-top:3px}
+.title{font-size:20px;font-weight:800;margin:0 0 4px}
+.praise{font-size:14px;line-height:1.55}
+.streak{display:inline-flex;gap:4px;align-items:center;background:var(--bg);border-radius:99px;padding:4px 10px;font-size:13px;margin-top:8px;font-weight:700}
+
+/* habits */
+.habit{display:flex;align-items:center;gap:12px}
+.habit .emo{font-size:28px;width:48px;height:48px;border-radius:14px;background:var(--bg);display:flex;align-items:center;justify-content:center;flex:none}
+.habit .body{flex:1;min-width:0}
+.habit .name{font-weight:700}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:9px;transition:width .5s}
+.habit.done .bar i{background:var(--good)}
+.habit .plus{width:46px;height:46px;border-radius:14px;background:var(--accent);color:#fff;font-size:26px;font-weight:700;flex:none}
+.habit.done .plus{background:var(--good)}
+.quick{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.quick button{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px}
+.quick input{width:90px;padding:6px 10px}
+.quick[hidden]{display:none}
+
+/* calendar */
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.heat div{aspect-ratio:1;border-radius:6px;background:var(--line);font-size:10px;display:flex;align-items:center;justify-content:center;color:transparent}
+.heat div.today{outline:2px solid var(--accent);outline-offset:1px}
+.heat .l1{background:#ffd9b8}.heat .l2{background:#ffb07a}.heat .l3{background:#ff7a45}.heat .l4{background:#2fb37a}
+.heat .wd{background:none;color:var(--sub);aspect-ratio:auto}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stats b{display:block;font-size:22px}
+.log{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.log:last-child{border:0}
+.log .x{color:var(--sub);padding:4px 8px}
+
+/* nav */
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;max-width:173px;padding:10px 0 12px;font-size:12px;color:var(--sub);display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button span{font-size:22px}
+nav button.on{color:var(--accent);font-weight:700}
+.view{display:none}.view.on{display:block}
+
+/* toast + confetti */
+#toast{position:fixed;left:50%;top:calc(16px + env(safe-area-inset-top));transform:translate(-50%,-140%);background:var(--ink);color:var(--bg);
+  padding:12px 18px;border-radius:14px;font-weight:700;font-size:15px;max-width:90vw;text-align:center;transition:transform .35s cubic-bezier(.2,1.4,.4,1);z-index:20}
+#toast.show{transform:translate(-50%,0)}
+.cf{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:15;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+.hedit{display:grid;grid-template-columns:52px 1fr;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}
+.hedit .g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;grid-column:1/3}
+pre{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:10px;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+  <!-- 今日 -->
+  <section id="v-today" class="view on">
+    <h1 id="dateLabel"></h1>
+    <div class="card hero">
+      <div class="ring">
+        <svg width="118" height="118"><circle cx="59" cy="59" r="50" fill="none" stroke="var(--line)" stroke-width="12"/>
+        <circle id="ringArc" cx="59" cy="59" r="50" fill="none" stroke="url(#gr)" stroke-width="12" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16" style="transition:stroke-dashoffset .7s"/>
+        <defs><linearGradient id="gr"><stop offset="0" stop-color="#ffb648"/><stop offset="1" stop-color="#ff7a45"/></linearGradient></defs></svg>
+        <div class="num"><b id="score">0</b><span>えらい度</span></div>
+      </div>
+      <div>
+        <p class="title" id="rank"></p>
+        <div class="praise" id="praise"></div>
+        <div class="streak" id="streak"></div>
+      </div>
+    </div>
+    <div id="habits"></div>
+  </section>
+
+  <!-- 記録 -->
+  <section id="v-history" class="view">
+    <h1>これまでのえらい</h1>
+    <div class="card stats" id="stats"></div>
+    <div class="card"><div class="row" style="justify-content:space-between;margin-bottom:10px"><b>直近12週</b><span class="muted">濃いほどえらい・緑は全達成</span></div><div class="heat" id="heat"></div></div>
+    <h2>今週の合計</h2>
+    <div class="card" id="week"></div>
+    <h2>最近の記録</h2>
+    <div class="card" id="logs"></div>
+  </section>
+
+  <!-- 設定 -->
+  <section id="v-settings" class="view">
+    <h1>設定</h1>
+    <div class="card">
+      <b>習慣と1日の目標</b>
+      <div id="hedits"></div>
+      <div class="row" style="margin-top:10px"><button class="btn ghost small" id="addHabit">＋ 習慣を追加</button><button class="btn small" id="saveHabits">保存</button></div>
+    </div>
+    <div class="card">
+      <b>取り込み（CSV）</b>
+      <p class="muted">Stravaの「activities.csv」（ナイキランクラブ→Strava連携した場合）、または <code>日付,習慣ID,値</code> 形式のCSVを読み込めます。</p>
+      <input type="file" id="csv" accept=".csv,text/csv">
+    </div>
+    <div class="card">
+      <b>iPhoneショートカットで自動記録</b>
+      <p class="muted">このURLを開くと記録されます（同じ日・同じ値の重複は無視）。ショートカットの「オートメーション」で、ランの後や毎晩に自動実行できます。</p>
+      <pre id="urlHelp"></pre>
+    </div>
+    <div class="card">
+      <b>バックアップ</b>
+      <p class="muted">データはこの端末のブラウザ内に保存されています。</p>
+      <div class="row"><button class="btn ghost small" id="exp">書き出し</button><label class="btn ghost small">読み込み<input type="file" id="imp" accept=".json" hidden></label></div>
+    </div>
+  </section>
+</main>
+
+<nav>
+  <button data-v="today" class="on"><span>☀️</span>今日</button>
+  <button data-v="history"><span>📅</span>記録</button>
+  <button data-v="settings"><span>⚙️</span>設定</button>
+</nav>
+<div id="toast"></div>
+
+<script>
+const KEY = 'erai-log-v1';
+const DEFAULT = {
+  habits: [
+    { id:'run',  name:'ランニング', emoji:'🏃', unit:'km',   goal:3,  steps:[1,3,5] },
+    { id:'read', name:'読書',       emoji:'📖', unit:'ページ', goal:20, steps:[10,20,50] },
+    { id:'move', name:'ストレッチ・筋トレ', emoji:'💪', unit:'回', goal:1, steps:[1] },
+  ],
+  logs: []
+};
+let db = load();
+const open = new Set();
+
+function load(){
+  try { const d = JSON.parse(localStorage.getItem(KEY)); if (d && d.habits) return d; } catch(e){}
+  return structuredClone(DEFAULT);
+}
+function save(){ localStorage.setItem(KEY, JSON.stringify(db)); }
+
+/* ---------- 日付 ---------- */
+const pad = n => String(n).padStart(2,'0');
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const today = () => ymd(new Date());
+const addDays = (s, n) => { const d = new Date(s+'T00:00:00'); d.setDate(d.getDate()+n); return ymd(d); };
+const WD = ['日','月','火','水','木','金','土'];
+
+/* ---------- 集計 ---------- */
+const habitById = id => db.habits.find(h => h.id === id);
+function total(date, hid){ return db.logs.filter(l => l.date===date && l.habit===hid).reduce((a,l)=>a+l.value,0); }
+function dayScore(date){
+  if (!db.habits.length) return 0;
+  const s = db.habits.reduce((a,h)=>a+Math.min(total(date,h.id)/h.goal,1),0);
+  return Math.round(s/db.habits.length*100);
+}
+function didAnything(date){ return db.logs.some(l => l.date===date); }
+function streak(test){
+  let d = today(), n = 0;
+  if (!test(d)) d = addDays(d,-1);          // 今日まだでも昨日まで続いていればOK
+  while (test(d)) { n++; d = addDays(d,-1); }
+  return n;
+}
+const fmt = v => Number.isInteger(v) ? v : v.toFixed(1);
+
+/* ---------- ほめ言葉 ---------- */
+const pick = a => a[Math.floor(Math.random()*a.length)];
+const RANKS = [
+  [0,  'これからえらくなる人', ['今日はまだこれから。1つだけやれば、もうえらい。','まずは1ページ、まずは1kmから。']],
+  [1,  'もうえらい',         ['記録しただけで、昨日の自分よりえらい。','動き出したのが一番えらい。','ゼロとイチは大違い。']],
+  [34, 'かなりえらい',       ['いい流れ。このまま行こう。','ちゃんと積み上がってる。','今日の自分、なかなかやる。']],
+  [67, 'すごくえらい',       ['あと少しで全部達成！','ここまでやれる人はそういない。','もう十分すぎるくらいえらい。']],
+  [100,'今日の主役',          ['全部達成！ 今日は胸を張って寝ていい。','完璧な1日。本当にえらい！','今日のあなたは文句なしにえらい。']],
+];
+function rankFor(score, any){
+  let r = RANKS[0];
+  for (const x of RANKS) if ((x[0]===1 ? any : score>=x[0]) && x[0] > 0) r = x;
+  return r;
+}
+const HABIT_PRAISE = {
+  run:  ['走った！ 脚が未来の自分に感謝してる。','ナイスラン！','その一歩一歩がえらい。'],
+  read: ['読んだ分だけ世界が広がった。','読書する人はえらい。','ページをめくったその手がえらい。'],
+};
+const GENERIC = ['えらい！','やったね！','積み重ねが一番強い。','今日もちゃんとやってる。'];
+
+/* ---------- 記録 ---------- */
+function addLog(hid, value, opts={}){
+  const h = habitById(hid); if (!h || !(value>0)) return false;
+  const date = opts.date || today();
+  if (opts.dedupe && db.logs.some(l=>l.date===date && l.habit===hid && Math.abs(l.value-value)<1e-6)) return false;
+  const before = dayScore(date), hBefore = total(date,hid);
+  db.logs.push({ id: Date.now().toString(36)+Math.random().toString(36).slice(2,6), date, habit:hid, value:+value, src:opts.src||'manual', ts:Date.now() });
+  save();
+  if (!opts.silent) {
+    const after = dayScore(date), hAfter = total(date,hid);
+    let msg;
+    if (after===100 && before<100) { msg = '🎉 今日の目標、全部達成！ 本当にえらい！'; confetti(120); }
+    else if (hAfter>=h.goal && hBefore<h.goal) { msg = `${h.emoji} ${h.name}の目標達成！ えらい！`; confetti(50); }
+    else msg = `${h.emoji} +${fmt(+value)}${h.unit}　${pick(HABIT_PRAISE[hid]||GENERIC)}`;
+    toast(msg);
+  }
+  render();
+  return true;
+}
+function delLog(id){ db.logs = db.logs.filter(l=>l.id!==id); save(); render(); }
+
+/* ---------- 描画 ---------- */
+function render(){
+  const t = today(), d = new Date();
+  document.getElementById('dateLabel').textContent = `${d.getMonth()+1}月${d.getDate()}日（${WD[d.getDay()]}）`;
+  const sc = dayScore(t), any = didAnything(t);
+  document.getElementById('score').textContent = sc;
+  document.getElementById('ringArc').style.strokeDashoffset = 314.16*(1-sc/100);
+  const r = rankFor(sc, any);
+  document.getElementById('rank').textContent = r[1];
+  const p = document.getElementById('praise');
+  if (p.dataset.rank !== r[1]) { p.textContent = pick(r[2]); p.dataset.rank = r[1]; }
+  const s = streak(didAnything);
+  document.getElementById('streak').textContent = s ? `🔥 ${s}日連続でえらい` : '🌱 今日から連続記録スタート';
+
+  document.getElementById('habits').innerHTML = db.habits.map(h=>{
+    const v = total(t,h.id), pct = Math.min(v/h.goal,1)*100, hs = streak(dd=>total(dd,h.id)>0);
+    return `<div class="card"><div class="habit ${v>=h.goal?'done':''}">
+      <div class="emo">${h.emoji}</div>
+      <div class="body"><div class="name">${esc(h.name)}</div>
+        <div class="muted">${fmt(v)} / ${h.goal} ${esc(h.unit)}${hs?`　🔥${hs}日`:''}</div>
+        <div class="bar"><i style="width:${pct}%"></i></div></div>
+      <button class="plus" data-quick="${h.id}" aria-label="${esc(h.name)}を記録">${v>=h.goal?'✓':'＋'}</button>
+    </div>
+    <div class="quick" id="q-${h.id}" ${open.has(h.id)?'':'hidden'}>
+      ${h.steps.map(n=>`<button data-add="${h.id}" data-v="${n}">+${n}${esc(h.unit)}</button>`).join('')}
+      <input type="number" inputmode="decimal" step="any" placeholder="数値" id="in-${h.id}">
+      <button data-addin="${h.id}">記録</button>
+    </div></div>`;
+  }).join('');
+
+  renderHistory();
+}
+
+function renderHistory(){
+  const t = today();
+  const days = [...new Set(db.logs.map(l=>l.date))];
+  const perfect = days.filter(d=>dayScore(d)===100).length;
+  document.getElementById('stats').innerHTML =
+    `<div><b>${days.length}</b><span class="muted">えらい日</span></div>
+     <div><b>${perfect}</b><span class="muted">全達成の日</span></div>
+     <div><b>${streak(didAnything)}</b><span class="muted">連続日数</span></div>`;
+
+  // 12週ヒートマップ（日曜はじまり）
+  const end = new Date(t+'T00:00:00'); const start = new Date(end); start.setDate(end.getDate()-end.getDay()-77);
+  let html = WD.map(w=>`<div class="wd">${w}</div>`).join('');
+  for (let d = new Date(start); d <= end; d.setDate(d.getDate()+1)) {
+    const k = ymd(d), sc = dayScore(k);
+    const lv = sc===100?4 : sc>=67?3 : sc>=34?2 : didAnything(k)?1 : 0;
+    html += `<div class="${lv?'l'+lv:''} ${k===t?'today':''}" title="${k} ${sc}"></div>`;
+  }
+  document.getElementById('heat').innerHTML = html;
+
+  // 今週の合計（月曜はじまり）
+  const dow = (new Date().getDay()+6)%7, wk = [...Array(dow+1)].map((_,i)=>addDays(t,-i));
+  document.getElementById('week').innerHTML = db.habits.map(h=>{
+    const v = wk.reduce((a,d)=>a+total(d,h.id),0), n = wk.filter(d=>total(d,h.id)>=h.goal).length;
+    return `<div class="log"><span>${h.emoji} ${esc(h.name)}</span><span><b>${fmt(v)}</b> ${esc(h.unit)}　<span class="muted">達成${n}日</span></span></div>`;
+  }).join('');
+
+  const recent = [...db.logs].sort((a,b)=>b.date.localeCompare(a.date)||b.ts-a.ts).slice(0,40);
+  document.getElementById('logs').innerHTML = recent.length ? recent.map(l=>{
+    const h = habitById(l.habit) || {emoji:'❔',name:l.habit,unit:''};
+    return `<div class="log"><span><span class="muted">${l.date.slice(5).replace('-','/')}</span>　${h.emoji} ${esc(h.name)} <b>${fmt(l.value)}</b>${esc(h.unit)}${l.src!=='manual'?` <span class="muted">(${esc(l.src)})</span>`:''}</span><button class="x" data-del="${l.id}">✕</button></div>`;
+  }).join('') : '<p class="muted">まだ記録がありません。今日の画面の＋から始めよう。</p>';
+}
+
+function renderSettings(){
+  document.getElementById('hedits').innerHTML = db.habits.map((h,i)=>`
+    <div class="hedit" data-i="${i}">
+      <input value="${esc(h.emoji)}" data-k="emoji" style="text-align:center">
+      <input value="${esc(h.name)}" data-k="name" placeholder="名前">
+      <div class="g">
+        <label class="muted">単位<input value="${esc(h.unit)}" data-k="unit"></label>
+        <label class="muted">1日の目標<input type="number" step="any" value="${h.goal}" data-k="goal"></label>
+        <label class="muted">ID<input value="${esc(h.id)}" data-k="id" ${db.logs.some(l=>l.habit===h.id)?'readonly':''}></label>
+      </div>
+      <div class="row" style="grid-column:1/3;justify-content:space-between">
+        <label class="muted" style="flex:1">ボタンの値（カンマ区切り）<input value="${h.steps.join(',')}" data-k="steps"></label>
+        <button class="btn ghost small" data-rm="${i}" style="margin-top:16px">削除</button>
+      </div>
+    </div>`).join('');
+  const base = location.origin + location.pathname;
+  document.getElementById('urlHelp').textContent =
+    db.habits.map(h=>`${h.emoji} ${base}?log=${h.id}&v=5`).join('\n') +
+    `\n\n日付指定: &date=2026-11-29\n記録元の表示: &src=NRC`;
+}
+function readHabitForm(){
+  return [...document.querySelectorAll('.hedit')].map(row=>{
+    const g = k => row.querySelector(`[data-k="${k}"]`).value.trim();
+    const steps = g('steps').split(',').map(Number).filter(n=>n>0);
+    return { id:g('id')||('h'+Date.now()), name:g('name')||'新しい習慣', emoji:g('emoji')||'⭐', unit:g('unit'), goal:Math.max(+g('goal')||1, 0.01), steps:steps.length?steps:[1] };
+  });
+}
+
+/* ---------- CSV ---------- */
+function parseCSV(text){
+  const rows = []; let row = [], cur = '', q = false;
+  for (let i=0;i<text.length;i++){
+    const c = text[i];
+    if (q) { if (c==='"' && text[i+1]==='"') { cur+='"'; i++; } else if (c==='"') q=false; else cur+=c; }
+    else if (c==='"') q = true;
+    else if (c===',') { row.push(cur); cur=''; }
+    else if (c==='\n' || c==='\r') { if (c==='\r' && text[i+1]==='\n') i++; row.push(cur); rows.push(row); row=[]; cur=''; }
+    else cur += c;
+  }
+  if (cur || row.length) { row.push(cur); rows.push(row); }
+  return rows.filter(r=>r.some(x=>x.trim()));
+}
+function importCSV(text){
+  const rows = parseCSV(text.replace(/^﻿/,'')); if (!rows.length) return toast('CSVが空でした');
+  const head = rows[0].map(s=>s.trim());
+  let n = 0;
+  const iDate = head.indexOf('Activity Date'), iType = head.indexOf('Activity Type'), iDist = head.indexOf('Distance');
+  if (iDate>=0 && iType>=0 && iDist>=0) {          // Strava 一括エクスポート
+    if (!habitById('run')) return toast('ID「run」の習慣がありません');
+    for (const r of rows.slice(1)) {
+      if (!/run/i.test(r[iType]||'')) continue;
+      const d = new Date(r[iDate]); const km = parseFloat(r[iDist]);
+      if (isNaN(d) || !(km>0)) continue;
+      if (addLog('run', Math.round(km*100)/100, {date:ymd(d), src:'Strava', dedupe:true, silent:true})) n++;
+    }
+  } else {                                          // 日付,習慣ID,値
+    const body = /^\d{4}[-/]/.test(head[0]) ? rows : rows.slice(1);
+    for (const r of body) {
+      const date = (r[0]||'').trim().replace(/\//g,'-').replace(/-(\d)(?=-|$)/g,'-0$1');
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+      if (addLog((r[1]||'').trim(), parseFloat(r[2]), {date, src:'CSV', dedupe:true, silent:true})) n++;
+    }
+  }
+  toast(n ? `📥 ${n}件取り込みました。えらい記録が増えた！` : '取り込める行がありませんでした');
+  render();
+}
+
+/* ---------- URLからの記録（ショートカット連携） ---------- */
+function handleURL(){
+  const p = new URLSearchParams(location.search);
+  if (!p.has('log')) return;
+  const hid = p.get('log'), v = parseFloat(p.get('v')||'1'), date = p.get('date')||undefined;
+  const ok = /^\d{4}-\d{2}-\d{2}$/.test(date||'2000-01-01') && addLog(hid, v, {date, src:p.get('src')||'URL', dedupe:true});
+  if (!ok) toast(habitById(hid) ? 'この記録はもう入っています 👍' : `習慣「${hid}」が見つかりません`);
+  history.replaceState(null,'',location.pathname);
+}
+
+/* ---------- 演出 ---------- */
+let tt;
+function toast(msg){ const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(()=>t.classList.remove('show'), 2600); }
+function confetti(n){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cols = ['#ff7a45','#ffb648','#2fb37a','#5aa9ff','#ff5c8a'];
+  for (let i=0;i<n;i++){
+    const e = document.createElement('i'); e.className='cf';
+    e.style.left = Math.random()*100+'vw'; e.style.background = pick(cols);
+    e.style.animationDuration = 1.6+Math.random()*1.6+'s'; e.style.animationDelay = Math.random()*.4+'s';
+    document.body.appendChild(e); setTimeout(()=>e.remove(), 3800);
+  }
+  navigator.vibrate?.(30);
+}
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+/* ---------- イベント ---------- */
+document.addEventListener('click', e=>{
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.v && b.closest('nav')) {
+    document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on', x===b));
+    document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on', x.id==='v-'+b.dataset.v));
+    if (b.dataset.v==='settings') renderSettings(); else render();
+    scrollTo(0,0); return;
+  }
+  if (b.dataset.quick) { const id = b.dataset.quick, q = document.getElementById('q-'+id); q.hidden = !q.hidden; q.hidden ? open.delete(id) : open.add(id); return; }
+  if (b.dataset.add) return addLog(b.dataset.add, +b.dataset.v);
+  if (b.dataset.addin) { const i = document.getElementById('in-'+b.dataset.addin); if (addLog(b.dataset.addin, parseFloat(i.value))) i.value=''; return; }
+  if (b.dataset.del) { if (confirm('この記録を消しますか？')) delLog(b.dataset.del); return; }
+  if (b.dataset.rm) { db.habits = readHabitForm(); db.habits.splice(+b.dataset.rm,1); renderSettings(); return; }
+});
+document.getElementById('addHabit').onclick = ()=>{ db.habits = readHabitForm(); db.habits.push({id:'h'+Date.now().toString(36),name:'',emoji:'⭐',unit:'分',goal:15,steps:[5,15,30]}); renderSettings(); };
+document.getElementById('saveHabits').onclick = ()=>{
+  const hs = readHabitForm(); const ids = hs.map(h=>h.id);
+  if (new Set(ids).size !== ids.length) return toast('IDが重複しています');
+  db.habits = hs; save(); render(); renderSettings(); toast('保存しました ✓');
+};
+document.getElementById('csv').onchange = async e=>{ const f = e.target.files[0]; if (f) importCSV(await f.text()); e.target.value=''; };
+document.getElementById('exp').onclick = ()=>{
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(db,null,1)],{type:'application/json'}));
+  a.download = `erai-log-${today()}.json`; a.click();
+};
+document.getElementById('imp').onchange = async e=>{
+  const f = e.target.files[0]; if (!f) return;
+  try { const d = JSON.parse(await f.text()); if (!d.habits || !d.logs) throw 0; if (confirm('今のデータを置き換えますか？')) { db = d; save(); render(); renderSettings(); toast('復元しました'); } }
+  catch { toast('読み込めないファイルです'); }
+  e.target.value='';
+};
+document.addEventListener('visibilitychange', ()=>{ if (!document.hidden) render(); }); // 日付またぎ対策
+
+render();
+handleURL();
+</script>
+</body>
+</html>
