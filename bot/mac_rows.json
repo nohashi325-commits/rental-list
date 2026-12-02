@@ -1,10 +1,58 @@
 {
-"at": "2026-12-02T09:46",
+"at": "2026-12-02T12:29",
 "status": {
 "goo": "ok"
 },
-"total": 2229,
+"total": 2054,
 "rows": [
+{
+"name": "東京タケサンハイツ",
+"addr": "東京都品川区東品川３丁目",
+"st": [
+"新馬場駅 徒歩6分"
+],
+"age": "築43年",
+"rent": "15万円",
+"fee": "0円",
+"layout": "3LDK",
+"area": "60.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1457200091670/145720/x41457200091670.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "シャルム武蔵小山",
+"addr": "東京都品川区荏原２丁目",
+"st": [
+"戸越銀座駅 徒歩6分"
+],
+"age": "築41年",
+"rent": "23万円",
+"fee": "6,000円",
+"layout": "2LDK",
+"area": "53.46㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1002120011204/100212/x41002120011204.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "シャルム武蔵小山",
+"addr": "東京都品川区荏原２丁目",
+"st": [
+"戸越銀座駅 徒歩5分"
+],
+"age": "築41年",
+"rent": "23万円",
+"fee": "6,000円",
+"layout": "2LDK",
+"area": "53.46㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1259230150061/125923/x41259230150061.html",
+"ward": "品川区",
+"src": "goo"
+},
 {
 "name": "東京都品川区荏原２丁目 築41年5ヶ月 10階建",
 "addr": "東京都品川区荏原２丁目",
@@ -22,18 +70,18 @@
 "src": "goo"
 },
 {
-"name": "ライオンズマンション北品川",
-"addr": "東京都品川区北品川１丁目",
+"name": "東京都品川区荏原２丁目 築41年5ヶ月 地上10階地下1階建",
+"addr": "東京都品川区荏原２丁目",
 "st": [
-"北品川駅 徒歩7分"
+"戸越銀座駅 徒歩5分"
 ],
-"age": "築48年",
-"rent": "15.50万円",
-"fee": "15,000円",
+"age": "築41年",
+"rent": "23万円",
+"fee": "6,000円",
 "layout": "2LDK",
-"area": "45.41㎡",
+"area": "53.46㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1587520000802/158752/x41587520000802.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1517680014651/151768/x41517680014651.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -54,18 +102,162 @@
 "src": "goo"
 },
 {
-"name": "東京タケサンハイツ",
-"addr": "東京都品川区東品川３",
+"name": "ｍａｇｎｏｌｉａ ｈｏｕｓｅ",
+"addr": "東京都品川区南品川４",
 "st": [
-"新馬場駅 徒歩6分"
+"大井町駅 徒歩10分"
 ],
-"age": "築43年",
-"rent": "15万円",
-"fee": "0円",
-"layout": "3LDK",
-"area": "60.32㎡",
+"age": "築39年",
+"rent": "17.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "65.5㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539554265/136150001/x1030H100539554265.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1457200090604/145720/x41457200090604.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "ｍａｇｎｏｌｉａ ｈｏｕｓｅ",
+"addr": "東京都品川区南品川４",
+"st": [
+"大井町駅 徒歩10分"
+],
+"age": "築39年",
+"rent": "14.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "50.2㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1457200089971/145720/x41457200089971.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "ｍａｇｎｏｌｉａ ｈｏｕｓｅ",
+"addr": "東京都品川区南品川４",
+"st": [
+"大井町駅 徒歩10分"
+],
+"age": "築39年",
+"rent": "18.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "65.5㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539865527/193369001/x1030H100539865527.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "井上アパート",
+"addr": "東京都品川区戸越３丁目",
+"st": [
+"戸越駅 徒歩3分"
+],
+"age": "築38年",
+"rent": "18.50万円",
+"fee": "0円",
+"layout": "4DK",
+"area": "67.1㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13109/1222260018630/122226/x41222260018630.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "戸越１丁目貸家",
+"addr": "東京都品川区戸越１",
+"st": [
+"戸越駅 徒歩4分"
+],
+"age": "築54年",
+"rent": "23万円",
+"fee": "0円",
+"layout": "3K",
+"area": "47.78㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539734172/122740001/x1030H100539734172.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "戸越１丁目貸家",
+"addr": "東京都品川区戸越１",
+"st": [
+"戸越駅 徒歩4分"
+],
+"age": "築54年",
+"rent": "23万円",
+"fee": "0円",
+"layout": "3K",
+"area": "47.78㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538613547/175002015/x1030H100538613547.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "セレーソ洗足",
+"addr": "東京都品川区小山７",
+"st": [
+"西小山駅 徒歩6分"
+],
+"age": "築22年",
+"rent": "22.50万円",
+"fee": "3,000円",
+"layout": "2LDK",
+"area": "57.96㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539747010/175002073/x1030H100539747010.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "セレーソ洗足",
+"addr": "東京都品川区小山７",
+"st": [
+"西小山駅 徒歩6分"
+],
+"age": "築22年",
+"rent": "22.50万円",
+"fee": "3,000円",
+"layout": "2LDK",
+"area": "57.96㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538136064/123005001/x1030H100538136064.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "アイルサイドテラス",
+"addr": "東京都品川区東品川１",
+"st": [
+"天王洲アイル駅 徒歩7分"
+],
+"age": "築28年",
+"rent": "22.90万円",
+"fee": "11,000円",
+"layout": "3LDK",
+"area": "69.49㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539761488/179833002/x1030H100539761488.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "東京都品川区南品川４ 築39年10ヶ月 5階建",
+"addr": "東京都品川区南品川４",
+"st": [
+"大井町駅 徒歩10分"
+],
+"age": "築39年",
+"rent": "18.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "65.5㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100481458602/176160001/x1030H100481458602.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -102,38 +294,6 @@
 "src": "goo"
 },
 {
-"name": "井上アパート",
-"addr": "東京都品川区戸越３",
-"st": [
-"戸越駅 徒歩3分"
-],
-"age": "築38年",
-"rent": "18.50万円",
-"fee": "0円",
-"layout": "4DK",
-"area": "67.1㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539268633/132898003/x1030H100539268633.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "シャルム武蔵小山",
-"addr": "東京都品川区荏原２",
-"st": [
-"戸越銀座駅 徒歩5分"
-],
-"age": "築41年",
-"rent": "23万円",
-"fee": "6,000円",
-"layout": "2LDK",
-"area": "53.46㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539273059/179578004/x1030H100539273059.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "東京都品川区荏原２ 築41年5ヶ月 地上10階地下1階建",
 "addr": "東京都品川区荏原２",
 "st": [
@@ -150,22 +310,6 @@
 "src": "goo"
 },
 {
-"name": "シャルム武蔵小山",
-"addr": "東京都品川区荏原２",
-"st": [
-"戸越銀座駅 徒歩6分"
-],
-"age": "築41年",
-"rent": "23万円",
-"fee": "6,000円",
-"layout": "2LDK",
-"area": "53.46㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100539249965/062459003/x1030H100539249965.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "東京都品川区戸越１ 築54年1ヶ月 2階建",
 "addr": "東京都品川区戸越１",
 "st": [
@@ -178,54 +322,6 @@
 "area": "47.78㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538863101/175002012/x1030H100538863101.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "シュガーシティ",
-"addr": "東京都品川区戸越６",
-"st": [
-"中延駅 徒歩4分"
-],
-"age": "築36年",
-"rent": "15.50万円",
-"fee": "2,000円",
-"layout": "2SLDK",
-"area": "60.1㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538632979/076493000/x1030H100538632979.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "戸越１丁目貸家",
-"addr": "東京都品川区戸越１",
-"st": [
-"戸越駅 徒歩4分"
-],
-"age": "築54年",
-"rent": "23万円",
-"fee": "0円",
-"layout": "3K",
-"area": "47.78㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538613547/175002015/x1030H100538613547.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "戸越１丁目貸家",
-"addr": "東京都品川区戸越１",
-"st": [
-"戸越駅 徒歩4分"
-],
-"age": "築54年",
-"rent": "23万円",
-"fee": "0円",
-"layout": "3K",
-"area": "47.78㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100536885090/139497001/x1030H100536885090.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -262,87 +358,7 @@
 "src": "goo"
 },
 {
-"name": "ナイスアーバン北品川",
-"addr": "東京都品川区北品川２",
-"st": [
-"新馬場駅 徒歩5分"
-],
-"age": "築29年",
-"rent": "19万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "56.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538490380/066835009/x1030H100538490380.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "ナイスアーバン北品川",
-"addr": "東京都品川区北品川２",
-"st": [
-"新馬場駅 徒歩5分"
-],
-"age": "築29年",
-"rent": "19万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "56.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538468601/130765004/x1030H100538468601.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "セレーソ洗足",
-"addr": "東京都品川区小山７",
-"st": [
-"西小山駅 徒歩6分"
-],
-"age": "築22年",
-"rent": "22.50万円",
-"fee": "3,000円",
-"layout": "2LDK",
-"area": "57.96㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538503110/175002073/x1030H100538503110.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "セレーソ洗足",
-"addr": "東京都品川区小山７",
-"st": [
-"西小山駅 徒歩6分"
-],
-"age": "築22年",
-"rent": "22.50万円",
-"fee": "3,000円",
-"layout": "2LDK",
-"area": "57.96㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538136064/123005001/x1030H100538136064.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "シュガーシティ",
-"addr": "東京都品川区戸越６",
-"st": [
-"中延駅 徒歩3分"
-],
-"age": "築36年",
-"rent": "15.50万円",
-"fee": "2,000円",
-"layout": "2LDK",
-"area": "60㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538323515/179577005/x1030H100538323515.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "東京都品川区戸越６ 築36年10ヶ月 3階建",
 "addr": "東京都品川区戸越６",
 "st": [
 "中延駅 徒歩4分"
@@ -353,7 +369,7 @@
 "layout": "2SLDK",
 "area": "60.1㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538384801/144590004/x1030H100538384801.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538465555/158045001/x1030H100538465555.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -370,22 +386,6 @@
 "area": "47.68㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100538398594/189669001/x1030H100538398594.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "東京都品川区北品川２ 築5年4ヶ月 8階建",
-"addr": "東京都品川区北品川２",
-"st": [
-"新馬場駅 徒歩6分"
-],
-"age": "築5年",
-"rent": "20.70万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "47.68㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1171411832/00285263/x01171411832.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -422,22 +422,6 @@
 "src": "goo"
 },
 {
-"name": "シャルム武蔵小杉",
-"addr": "東京都品川区荏原２",
-"st": [
-"戸越銀座駅 徒歩5分"
-],
-"age": "築41年",
-"rent": "23万円",
-"fee": "6,000円",
-"layout": "2LDK",
-"area": "53.46㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100537887330/194650001/x1030H100537887330.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "セレーソ洗足",
 "addr": "東京都品川区小山７",
 "st": [
@@ -470,18 +454,18 @@
 "src": "goo"
 },
 {
-"name": "東京都品川区小山７ 築22年1ヶ月 2階建",
-"addr": "東京都品川区小山７",
+"name": "東京都品川区北品川１ 築48年4ヶ月 8階建",
+"addr": "東京都品川区北品川１",
 "st": [
-"洗足駅 徒歩5分"
+"北品川駅 徒歩7分"
 ],
-"age": "築22年",
-"rent": "22.50万円",
-"fee": "3,000円",
+"age": "築48年",
+"rent": "15.50万円",
+"fee": "15,000円",
 "layout": "2LDK",
-"area": "57.96㎡",
+"area": "45.41㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100536503891/191764001/x1030H100536503891.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100536504610/175556004/x1030H100536504610.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -498,22 +482,6 @@
 "area": "57.96㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100536329943/175236001/x1030H100536329943.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "東京都品川区北品川１ 築48年4ヶ月 8階建",
-"addr": "東京都品川区北品川１",
-"st": [
-"北品川駅 徒歩7分"
-],
-"age": "築48年",
-"rent": "15.50万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "45.41㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100536504610/175556004/x1030H100536504610.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -566,18 +534,18 @@
 "src": "goo"
 },
 {
-"name": "東京都品川区小山１ 築64年10ヶ月 2階建",
-"addr": "東京都品川区小山１",
+"name": "ライオンズマンション北品川",
+"addr": "東京都品川区北品川１",
 "st": [
-"不動前駅 徒歩7分"
+"北品川駅 徒歩4分"
 ],
-"age": "築64年",
-"rent": "13万円",
-"fee": "0円",
-"layout": "3K",
-"area": "71.1㎡",
+"age": "築48年",
+"rent": "15.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "45.41㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100535548528/141647002/x1030H100535548528.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100535978686/062459003/x1030H100535978686.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -614,54 +582,6 @@
 "src": "goo"
 },
 {
-"name": "アイルサイドテラス",
-"addr": "東京都品川区東品川１",
-"st": [
-"天王洲アイル駅 徒歩7分"
-],
-"age": "築28年",
-"rent": "22.90万円",
-"fee": "11,000円",
-"layout": "3LDK",
-"area": "69.49㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100535439516/085226004/x1030H100535439516.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "ｍａｇｎｏｌｉａ ｈｏｕｓｅ",
-"addr": "東京都品川区南品川４",
-"st": [
-"大井町駅 徒歩10分"
-],
-"age": "築39年",
-"rent": "17.50万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "65.5㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100535296161/144590005/x1030H100535296161.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "ｍａｇｎｏｌｉａ ｈｏｕｓｅ",
-"addr": "東京都品川区南品川４",
-"st": [
-"大井町駅 徒歩10分"
-],
-"age": "築39年",
-"rent": "14.50万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "50.2㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100533680606/144590005/x1030H100533680606.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "ドミサイルシナガワ",
 "addr": "東京都品川区南品川１",
 "st": [
@@ -690,6 +610,22 @@
 "area": "47.68㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100533710666/151794005/x1030H100533710666.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "Ｌｅａ Ｈａｌｅ（レア ハレ）",
+"addr": "東京都品川区北品川２",
+"st": [
+"新馬場駅 徒歩6分"
+],
+"age": "築5年",
+"rent": "20.70万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "47.68㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100533524686/123005004/x1030H100533524686.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -742,22 +678,6 @@
 "src": "goo"
 },
 {
-"name": "ヴィラゾン",
-"addr": "東京都品川区上大崎３",
-"st": [
-"目黒駅 徒歩3分"
-],
-"age": "築45年",
-"rent": "23万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "58.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100517723415/144005003/x1030H100517723415.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "コリーヌ洗足",
 "addr": "東京都品川区小山７",
 "st": [
@@ -786,6 +706,22 @@
 "area": "64.59㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1153788729/00107464/x01153788729.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "ヴィラゾン",
+"addr": "東京都品川区上大崎３",
+"st": [
+"目黒駅 徒歩3分"
+],
+"age": "築45年",
+"rent": "23万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "58.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100505497969/002301000/x1030H100505497969.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -822,6 +758,38 @@
 "src": "goo"
 },
 {
+"name": "ドゥ‐ コルド",
+"addr": "東京都品川区小山６丁目",
+"st": [
+"西小山駅 徒歩2分"
+],
+"age": "築2年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "50.4㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1111892819/00611156/x01111892819.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "シュガーシティ",
+"addr": "東京都品川区戸越６丁目",
+"st": [
+"中延駅 徒歩3分"
+],
+"age": "築36年",
+"rent": "15.50万円",
+"fee": "2,000円",
+"layout": "2LDK",
+"area": "60㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1135757226/00101726/x01135757226.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
 "name": "東京都品川区戸越６丁目 築36年12ヶ月 地上3階地下1階建",
 "addr": "東京都品川区戸越６丁目",
 "st": [
@@ -834,38 +802,6 @@
 "area": "60㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1135757326/00281739/x01135757326.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "マイキャッスル目黒不動前",
-"addr": "東京都品川区西五反田３丁目",
-"st": [
-"不動前駅 徒歩4分"
-],
-"age": "築25年",
-"rent": "22.50万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "60.13㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993014914/00012416/x06993014914.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "ライオンズマンション北品川第二",
-"addr": "東京都品川区北品川１丁目",
-"st": [
-"北品川駅 徒歩5分"
-],
-"age": "築42年",
-"rent": "15.50万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "57.37㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993022543/00511920/x06993022543.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -902,6 +838,38 @@
 "src": "goo"
 },
 {
+"name": "マイキャッスル目黒不動前",
+"addr": "東京都品川区西五反田３丁目",
+"st": [
+"不動前駅 徒歩4分"
+],
+"age": "築25年",
+"rent": "22.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "60.13㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993014914/00012416/x06993014914.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
+"name": "ライオンズマンション北品川第二",
+"addr": "東京都品川区北品川１丁目",
+"st": [
+"北品川駅 徒歩5分"
+],
+"age": "築42年",
+"rent": "15.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "57.37㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993022543/00511920/x06993022543.html",
+"ward": "品川区",
+"src": "goo"
+},
+{
 "name": "花善ビル",
 "addr": "東京都品川区戸越２丁目",
 "st": [
@@ -934,22 +902,6 @@
 "src": "goo"
 },
 {
-"name": "市川邸",
-"addr": "東京都品川区荏原１丁目",
-"st": [
-"戸越銀座駅 徒歩7分"
-],
-"age": "築49年",
-"rent": "18万円",
-"fee": "0円",
-"layout": "3DK",
-"area": "50.12㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1183406415/00102083/x01183406415.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
 "name": "Ｄｅａｒ Ｃｏｕｒｔ 南品川",
 "addr": "東京都品川区南品川４丁目",
 "st": [
@@ -966,19 +918,35 @@
 "src": "goo"
 },
 {
-"name": "ＬＥＧＡＬＡＮＤ東品川",
-"addr": "東京都品川区東品川１丁目",
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
 "st": [
-"北品川駅 徒歩10分"
+"武蔵小山駅 徒歩12分"
 ],
-"age": "築11年",
-"rent": "18.90万円",
-"fee": "10,000円",
-"layout": "3DK",
-"area": "57.6㎡",
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1101861436/00282258/x01101861436.html",
-"ward": "品川区",
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13110/1574450016526/157445/x41574450016526.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537486443/083652019/x1030H100537486443.html",
+"ward": "目黒区",
 "src": "goo"
 },
 {
@@ -1046,6 +1014,38 @@
 "src": "goo"
 },
 {
+"name": "東京都目黒区目黒本町４丁目 築20年11ヶ月 3階建",
+"addr": "東京都目黒区目黒本町４丁目",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13110/1574480015438/157448/x41574480015438.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区中町１丁目 築23年11ヶ月 5階建",
+"addr": "東京都目黒区中町１丁目",
+"st": [
+"学芸大学駅 徒歩15分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "51.42㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13110/1460930076889/146093/x41460930076889.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
 "name": "ＮＯＶＡハイツ学芸大学",
 "addr": "東京都目黒区中央町２",
 "st": [
@@ -1057,7 +1057,7 @@
 "layout": "2LDK",
 "area": "52.25㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100539643827/103842006/x1030H100539643827.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100539633920/103842014/x1030H100539633920.html",
 "ward": "目黒区",
 "src": "goo"
 },
@@ -1078,18 +1078,18 @@
 "src": "goo"
 },
 {
-"name": "日興パレス駒場",
-"addr": "東京都目黒区駒場１",
+"name": "ＨＪ ＰＬＡＣＥ 目黒通り",
+"addr": "東京都目黒区下目黒２",
 "st": [
-"神泉駅 徒歩6分"
+"目黒駅 徒歩9分"
 ],
-"age": "築44年",
-"rent": "18.50万円",
-"fee": "5,000円",
-"layout": "3LDK",
-"area": "55.93㎡",
+"age": "築3年",
+"rent": "19.20万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "52.58㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100539467358/062459019/x1030H100539467358.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100539549057/042934000/x1030H100539549057.html",
 "ward": "目黒区",
 "src": "goo"
 },
@@ -1142,38 +1142,6 @@
 "src": "goo"
 },
 {
-"name": "アーバンフラッツ目黒本町",
-"addr": "東京都目黒区目黒本町４",
-"st": [
-"武蔵小山駅 徒歩12分"
-],
-"age": "築20年",
-"rent": "21.50万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "58.32㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100539137307/169305003/x1030H100539137307.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
-"name": "アーバンフラッツ目黒本町",
-"addr": "東京都目黒区目黒本町４",
-"st": [
-"武蔵小山駅 徒歩12分"
-],
-"age": "築20年",
-"rent": "21.50万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "58.32㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538417763/062459000/x1030H100538417763.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
 "name": "クリオ目黒ラ・モード",
 "addr": "東京都目黒区中町１",
 "st": [
@@ -1202,22 +1170,6 @@
 "area": "62.43㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538855084/179833002/x1030H100538855084.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
-"name": "大橋１丁目戸建",
-"addr": "東京都目黒区大橋１",
-"st": [
-"池尻大橋駅 徒歩6分"
-],
-"age": "築21年",
-"rent": "20万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "62.43㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538807719/180435002/x1030H100538807719.html",
 "ward": "目黒区",
 "src": "goo"
 },
@@ -1266,38 +1218,6 @@
 "area": "49.55㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1135168036/00270810/x01135168036.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
-"name": "クリオ目黒ラモード",
-"addr": "東京都目黒区中町１",
-"st": [
-"学芸大学駅 徒歩15分"
-],
-"age": "築23年",
-"rent": "23万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "51.42㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538647620/169482001/x1030H100538647620.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
-"name": "東京都目黒区中町１丁目",
-"addr": "東京都目黒区中町１丁目",
-"st": [
-"学芸大学駅 徒歩15分"
-],
-"age": "築23年",
-"rent": "23万円",
-"fee": "15,000円",
-"layout": "2LDK",
-"area": "51.42㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538700619/193369001/x1030H100538700619.html",
 "ward": "目黒区",
 "src": "goo"
 },
@@ -1394,22 +1314,6 @@
 "area": "55.93㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537625994/175556001/x1030H100537625994.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
-"name": "ＨＪ ＰＬＡＣＥ 目黒通り",
-"addr": "東京都目黒区下目黒２",
-"st": [
-"目黒駅 徒歩9分"
-],
-"age": "築3年",
-"rent": "19.20万円",
-"fee": "8,000円",
-"layout": "2LDK",
-"area": "52.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537437327/184939001/x1030H100537437327.html",
 "ward": "目黒区",
 "src": "goo"
 },
@@ -1638,6 +1542,22 @@
 "src": "goo"
 },
 {
+"name": "アジュール目黒本町",
+"addr": "東京都目黒区目黒本町１",
+"st": [
+"学芸大学駅 徒歩12分"
+],
+"age": "築10年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "56.38㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1194404233/00105038/x01194404233.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
 "name": "東京都目黒区目黒１ 築35年8ヶ月 4階建",
 "addr": "東京都目黒区目黒１",
 "st": [
@@ -1830,38 +1750,6 @@
 "src": "goo"
 },
 {
-"name": "東京都目黒区青葉台１丁目 築48年3ヶ月 13階建",
-"addr": "東京都目黒区青葉台１丁目",
-"st": [
-"中目黒駅 徒歩5分"
-],
-"age": "築48年",
-"rent": "19万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "47.5㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1168200932/00285263/x01168200932.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
-"name": "東京都目黒区下目黒２丁目 築3年5ヶ月 地上5階地下1階建",
-"addr": "東京都目黒区下目黒２丁目",
-"st": [
-"目黒駅 徒歩9分"
-],
-"age": "築3年",
-"rent": "19.20万円",
-"fee": "8,000円",
-"layout": "2LDK",
-"area": "52.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1168781232/00285263/x01168781232.html",
-"ward": "目黒区",
-"src": "goo"
-},
-{
 "name": "アーデルハイツ学芸大",
 "addr": "東京都目黒区中央町２丁目",
 "st": [
@@ -1942,19 +1830,35 @@
 "src": "goo"
 },
 {
-"name": "ニューガイアリルーム目黒Ｎо．３０",
-"addr": "東京都目黒区下目黒６丁目",
+"name": "渋谷本町マンション（本町２－３５－２）",
+"addr": "東京都渋谷区本町２丁目",
 "st": [
-"武蔵小山駅 徒歩13分"
+"西新宿五丁目駅 徒歩10分"
 ],
-"age": "築46年",
-"rent": "17.50万円",
+"age": "築38年",
+"rent": "17.70万円",
+"fee": "6,000円",
+"layout": "3DK",
+"area": "49.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13113/1259230150081/125923/x41259230150081.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "セレッソ幡ヶ谷",
+"addr": "東京都渋谷区幡ヶ谷２丁目",
+"st": [
+"幡ヶ谷駅 徒歩6分"
+],
+"age": "築30年",
+"rent": "22.50万円",
 "fee": "5,000円",
 "layout": "2LDK",
-"area": "49.8㎡",
+"area": "60.5㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1174119107/00530921/x01174119107.html",
-"ward": "目黒区",
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13113/1580550009071/158055/x41580550009071.html",
+"ward": "渋谷区",
 "src": "goo"
 },
 {
@@ -2044,12 +1948,12 @@
 "初台駅 徒歩11分"
 ],
 "age": "築21年",
-"rent": "21万円",
+"rent": "21.50万円",
 "fee": "5,000円",
 "layout": "2LDK",
-"area": "64.59㎡",
+"area": "66.66㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539325679/077704000/x1030H100539325679.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13113/1157100169293/115710/x41157100169293.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2060,12 +1964,12 @@
 "初台駅 徒歩11分"
 ],
 "age": "築21年",
-"rent": "21.50万円",
+"rent": "21万円",
 "fee": "5,000円",
 "layout": "2LDK",
-"area": "66.66㎡",
+"area": "64.59㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100538865890/176296001/x1030H100538865890.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539325679/077704000/x1030H100539325679.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2134,7 +2038,103 @@
 "src": "goo"
 },
 {
-"name": "リフォーム完了 日興初台スカイマンション Ｚ",
+"name": "東京都渋谷区本町１ 築56年9ヶ月 9階建",
+"addr": "東京都渋谷区本町１",
+"st": [
+"幡ヶ谷駅 徒歩2分"
+],
+"age": "築56年",
+"rent": "14.70万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "48.52㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539799175/088947009/x1030H100539799175.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "マツダマンション",
+"addr": "東京都渋谷区本町１",
+"st": [
+"幡ヶ谷駅 徒歩3分"
+],
+"age": "築56年",
+"rent": "14.70万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "48.52㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539800271/179577027/x1030H100539800271.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "東京都渋谷区本町１ 築56年4ヶ月 8階建",
+"addr": "東京都渋谷区本町１",
+"st": [
+"幡ヶ谷駅 徒歩4分"
+],
+"age": "築56年",
+"rent": "14.70万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "48.52㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539867419/154195001/x1030H100539867419.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "マツダマンション",
+"addr": "東京都渋谷区本町１",
+"st": [
+"幡ヶ谷駅 徒歩4分"
+],
+"age": "築56年",
+"rent": "14.70万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "48.52㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539865913/061278002/x1030H100539865913.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "ヴェラハイツ恵比寿",
+"addr": "東京都渋谷区恵比寿１",
+"st": [
+"恵比寿駅 徒歩4分"
+],
+"age": "築46年",
+"rent": "21万円",
+"fee": "11,000円",
+"layout": "2LDK",
+"area": "52.8㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539804427/123005003/x1030H100539804427.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "マツダマンション",
+"addr": "東京都渋谷区本町１",
+"st": [
+"幡ヶ谷駅 徒歩5分"
+],
+"age": "築56年",
+"rent": "14.70万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "48.52㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539731652/129459002/x1030H100539731652.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "リフォーム完了 日興初台スカイマンション Ａ",
 "addr": "東京都渋谷区本町１",
 "st": [
 "初台駅 徒歩6分"
@@ -2145,7 +2145,55 @@
 "layout": "2LDK",
 "area": "48㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539053786/117212001/x1030H100539053786.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539719432/117212001/x1030H100539719432.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "サニーハイツ",
+"addr": "東京都渋谷区恵比寿西２",
+"st": [
+"恵比寿駅 徒歩6分"
+],
+"age": "築37年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "72.94㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539777149/001692000/x1030H100539777149.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "渋谷本町マンション",
+"addr": "東京都渋谷区本町２",
+"st": [
+"初台駅 徒歩8分"
+],
+"age": "築38年",
+"rent": "17.70万円",
+"fee": "6,000円",
+"layout": "3DK",
+"area": "49.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539805236/152509004/x1030H100539805236.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "セレ渋谷本町 メゾネット",
+"addr": "東京都渋谷区本町４",
+"st": [
+"西新宿五丁目駅 徒歩7分"
+],
+"age": "築21年",
+"rent": "21.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "66.66㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539559825/117212001/x1030H100539559825.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2162,22 +2210,6 @@
 "area": "49.25㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100539030139/165565001/x1030H100539030139.html",
-"ward": "渋谷区",
-"src": "goo"
-},
-{
-"name": "渋谷本町マンション（本町２－３５－２）",
-"addr": "東京都渋谷区本町２",
-"st": [
-"西新宿五丁目駅 徒歩10分"
-],
-"age": "築38年",
-"rent": "17.70万円",
-"fee": "6,000円",
-"layout": "3DK",
-"area": "49.25㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100538943784/152915007/x1030H100538943784.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2210,6 +2242,22 @@
 "area": "64.59㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100538951314/001027033/x1030H100538951314.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "セレ渋谷本町",
+"addr": "東京都渋谷区本町４",
+"st": [
+"初台駅 徒歩11分"
+],
+"age": "築21年",
+"rent": "21.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "66.66㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100519572210/001027033/x1030H100519572210.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2310,22 +2358,6 @@
 "src": "goo"
 },
 {
-"name": "セレッソ幡ヶ谷",
-"addr": "東京都渋谷区幡ヶ谷２",
-"st": [
-"幡ヶ谷駅 徒歩6分"
-],
-"age": "築30年",
-"rent": "22.50万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "60.5㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100537759157/173664001/x1030H100537759157.html",
-"ward": "渋谷区",
-"src": "goo"
-},
-{
 "name": "東京都渋谷区幡ヶ谷２ 築30年2ヶ月 5階建",
 "addr": "東京都渋谷区幡ヶ谷２",
 "st": [
@@ -2358,22 +2390,6 @@
 "src": "goo"
 },
 {
-"name": "ウィンベル広尾",
-"addr": "東京都渋谷区恵比寿３",
-"st": [
-"恵比寿駅 徒歩10分"
-],
-"age": "築39年",
-"rent": "20万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "50.93㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100535183918/107153001/x1030H100535183918.html",
-"ward": "渋谷区",
-"src": "goo"
-},
-{
 "name": "東京都渋谷区本町５ 築28年11ヶ月 7階建",
 "addr": "東京都渋谷区本町５",
 "st": [
@@ -2401,7 +2417,7 @@
 "layout": "3LDK",
 "area": "62.44㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100535024127/191612001/x1030H100535024127.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100535102566/081861002/x1030H100535102566.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2502,22 +2518,6 @@
 "src": "goo"
 },
 {
-"name": "東京都渋谷区幡ヶ谷１ 築54年4ヶ月 地上13階地下2階建",
-"addr": "東京都渋谷区幡ヶ谷１",
-"st": [
-"幡ヶ谷駅 徒歩1分"
-],
-"age": "築54年",
-"rent": "19.50万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "56.19㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100534296201/154195001/x1030H100534296201.html",
-"ward": "渋谷区",
-"src": "goo"
-},
-{
 "name": "東京都渋谷区幡ヶ谷１ 築54年4ヶ月 13階建",
 "addr": "東京都渋谷区幡ヶ谷１",
 "st": [
@@ -2530,6 +2530,22 @@
 "area": "56㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100534275502/088947006/x1030H100534275502.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "東京都渋谷区幡ヶ谷１ 築54年4ヶ月 地上13階地下2階建",
+"addr": "東京都渋谷区幡ヶ谷１",
+"st": [
+"幡ヶ谷駅 徒歩1分"
+],
+"age": "築54年",
+"rent": "19.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.19㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100534296201/154195001/x1030H100534296201.html",
 "ward": "渋谷区",
 "src": "goo"
 },
@@ -2710,22 +2726,6 @@
 "src": "goo"
 },
 {
-"name": "メイプルベル渋谷本町（新宿五丁目駅１０分）",
-"addr": "東京都渋谷区本町５丁目",
-"st": [
-"西新宿五丁目駅 徒歩10分"
-],
-"age": "築12年",
-"rent": "20.50万円",
-"fee": "6,500円",
-"layout": "2LDK",
-"area": "53.25㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13113/6992478196/00276743/x06992478196.html",
-"ward": "渋谷区",
-"src": "goo"
-},
-{
 "name": "ブッシュクローバー",
 "addr": "東京都渋谷区初台２丁目",
 "st": [
@@ -2742,6 +2742,22 @@
 "src": "goo"
 },
 {
+"name": "ビレッジハウス芝浦タワー１号棟",
+"addr": "東京都港区海岸３丁目",
+"st": [
+"芝浦ふ頭駅 徒歩6分"
+],
+"age": "築33年",
+"rent": "21.13万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1070950164865/107095/x41070950164865.html",
+"ward": "港区",
+"src": "goo"
+},
+{
 "name": "東京都港区白金台１丁目 築27年12ヶ月 15階建",
 "addr": "東京都港区白金台１丁目",
 "st": [
@@ -2754,22 +2770,6 @@
 "area": "48.26㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1588580000426/158858/x41588580000426.html",
-"ward": "港区",
-"src": "goo"
-},
-{
-"name": "ビレッジハウス芝浦タワー１号棟",
-"addr": "東京都港区海岸３丁目",
-"st": [
-"芝浦ふ頭駅 徒歩6分"
-],
-"age": "築33年",
-"rent": "21.13万円",
-"fee": "0円",
-"layout": "3DK",
-"area": "60.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1422810022532/142281/x41422810022532.html",
 "ward": "港区",
 "src": "goo"
 },
@@ -2818,6 +2818,38 @@
 "area": "56.28㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1577680016676/157768/x41577680016676.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "グランドメゾン田町",
+"addr": "東京都港区芝浦２丁目",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築44年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1507360042941/150736/x41507360042941.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩6分"
+],
+"age": "築33年",
+"rent": "21.13万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100539804378/123005004/x1030H100539804378.html",
 "ward": "港区",
 "src": "goo"
 },
@@ -2902,22 +2934,6 @@
 "src": "goo"
 },
 {
-"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
-"addr": "東京都港区海岸３",
-"st": [
-"田町駅 徒歩12分"
-],
-"age": "築33年",
-"rent": "21.13万円",
-"fee": "0円",
-"layout": "3DK",
-"area": "60.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537880647/182696001/x1030H100537880647.html",
-"ward": "港区",
-"src": "goo"
-},
-{
 "name": "東京都港区高輪２ 築54年10ヶ月 13階建",
 "addr": "東京都港区高輪２",
 "st": [
@@ -2930,22 +2946,6 @@
 "area": "46.1㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537662520/193199002/x1030H100537662520.html",
-"ward": "港区",
-"src": "goo"
-},
-{
-"name": "東京都港区三田２ 築30年10ヶ月 11階建",
-"addr": "東京都港区三田２",
-"st": [
-"三田駅 徒歩7分"
-],
-"age": "築30年",
-"rent": "23万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "57.6㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537558481/148996001/x1030H100537558481.html",
 "ward": "港区",
 "src": "goo"
 },
@@ -2978,22 +2978,6 @@
 "area": "51.45㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100535225470/184032002/x1030H100535225470.html",
-"ward": "港区",
-"src": "goo"
-},
-{
-"name": "グランドメゾン田町",
-"addr": "東京都港区芝浦２",
-"st": [
-"田町駅 徒歩11分"
-],
-"age": "築44年",
-"rent": "23万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "51.45㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100534978760/085226008/x1030H100534978760.html",
 "ward": "港区",
 "src": "goo"
 },
@@ -3142,6 +3126,22 @@
 "src": "goo"
 },
 {
+"name": "グランドメゾン田町",
+"addr": "東京都港区芝浦２丁目",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築37年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/6992833285/00275783/x06992833285.html",
+"ward": "港区",
+"src": "goo"
+},
+{
 "name": "東京都港区高輪２丁目 築56年9ヶ月 8階建",
 "addr": "東京都港区高輪２丁目",
 "st": [
@@ -3170,22 +3170,6 @@
 "area": "51.45㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/1108146237/00270760/x01108146237.html",
-"ward": "港区",
-"src": "goo"
-},
-{
-"name": "グランドメゾン田町",
-"addr": "東京都港区芝浦２丁目",
-"st": [
-"田町駅 徒歩10分"
-],
-"age": "築37年",
-"rent": "23万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "51.45㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/6992833285/00275783/x06992833285.html",
 "ward": "港区",
 "src": "goo"
 },
@@ -3222,22 +3206,6 @@
 "src": "goo"
 },
 {
-"name": "東京都新宿区百人町２丁目 築43年2ヶ月 10階建",
-"addr": "東京都新宿区百人町２丁目",
-"st": [
-"新大久保駅 徒歩2分"
-],
-"age": "築43年",
-"rent": "23万円",
-"fee": "25,000円",
-"layout": "2LDK",
-"area": "45.89㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13104/1290190078204/129019/x41290190078204.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
 "name": "東京都新宿区大久保１丁目 築48年5ヶ月 地上12階地下1階建",
 "addr": "東京都新宿区大久保１丁目",
 "st": [
@@ -3249,7 +3217,7 @@
 "layout": "2LDK",
 "area": "47.25㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13104/1290190078715/129019/x41290190078715.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13104/1446950063230/144695/x41446950063230.html",
 "ward": "新宿区",
 "src": "goo"
 },
@@ -3266,6 +3234,22 @@
 "area": "47.25㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/4/13104/1539250006048/153925/x41539250006048.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区須賀町 築58年12ヶ月 地上5階地下1階建",
+"addr": "東京都新宿区須賀町",
+"st": [
+"四谷三丁目駅 徒歩10分"
+],
+"age": "築58年",
+"rent": "11.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "46.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13104/1576780003962/157678/x41576780003962.html",
 "ward": "新宿区",
 "src": "goo"
 },
@@ -3398,6 +3382,22 @@
 "src": "goo"
 },
 {
+"name": "ハイネスロフティ",
+"addr": "東京都新宿区西新宿４丁目",
+"st": [
+"都庁前駅 徒歩8分"
+],
+"age": "築47年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "3LDK",
+"area": "62.7㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13104/1259230141011/125923/x41259230141011.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
 "name": "東京都新宿区市谷薬王寺町 築20年2ヶ月 地上5階地下1階建",
 "addr": "東京都新宿区市谷薬王寺町",
 "st": [
@@ -3452,28 +3452,76 @@
 "曙橋駅 徒歩8分"
 ],
 "age": "築21年",
-"rent": "19.20万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "46.42㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539406457/116518079/x1030H100539406457.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
-"name": "市谷本村町レジデンス",
-"addr": "東京都新宿区市谷本村町",
-"st": [
-"曙橋駅 徒歩8分"
-],
-"age": "築21年",
 "rent": "22.60万円",
 "fee": "12,000円",
 "layout": "2LDK",
 "area": "65.69㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539373831/194479001/x1030H100539373831.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539714019/084949036/x1030H100539714019.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "明優ビル",
+"addr": "東京都新宿区大久保１",
+"st": [
+"新大久保駅 徒歩5分"
+],
+"age": "築50年",
+"rent": "22万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "50㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539719117/176229001/x1030H100539719117.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.4㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539739194/149891007/x1030H100539739194.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.3㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538797782/188857001/x1030H100538797782.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァン・ヴェール新宿",
+"addr": "東京都新宿区大久保１",
+"st": [
+"東新宿駅 徒歩3分"
+],
+"age": "築48年",
+"rent": "21.90万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "47.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100537871076/191707001/x1030H100537871076.html",
 "ward": "新宿区",
 "src": "goo"
 },
@@ -3574,22 +3622,6 @@
 "src": "goo"
 },
 {
-"name": "ヴァン＊ヴェ一ル新宿",
-"addr": "東京都新宿区大久保１",
-"st": [
-"東新宿駅 徒歩1分"
-],
-"age": "築48年",
-"rent": "18.20万円",
-"fee": "8,000円",
-"layout": "2LDK",
-"area": "47.25㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539143315/177341001/x1030H100539143315.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
 "name": "ヴァン？ヴェ一ル新宿",
 "addr": "東京都新宿区大久保１",
 "st": [
@@ -3606,50 +3638,18 @@
 "src": "goo"
 },
 {
-"name": "ハイホーム本陣",
-"addr": "東京都新宿区富久町",
+"name": "ヴァン＊ヴェ一ル新宿",
+"addr": "東京都新宿区大久保１",
 "st": [
-"新宿御苑前駅 徒歩7分"
+"東新宿駅 徒歩1分"
 ],
-"age": "築44年",
-"rent": "22万円",
-"fee": "10,000円",
+"age": "築48年",
+"rent": "18.20万円",
+"fee": "8,000円",
 "layout": "2LDK",
-"area": "56.4㎡",
+"area": "47.25㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538869721/149891011/x1030H100538869721.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
-"name": "ハイホーム本陣",
-"addr": "東京都新宿区富久町",
-"st": [
-"新宿御苑前駅 徒歩7分"
-],
-"age": "築44年",
-"rent": "22.50万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "51.3㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538797782/188857001/x1030H100538797782.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
-"name": "ハイネスロフティ",
-"addr": "東京都新宿区西新宿４",
-"st": [
-"都庁前駅 徒歩8分"
-],
-"age": "築47年",
-"rent": "23万円",
-"fee": "10,000円",
-"layout": "3LDK",
-"area": "62.7㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538940286/152915007/x1030H100538940286.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539143315/177341001/x1030H100539143315.html",
 "ward": "新宿区",
 "src": "goo"
 },
@@ -3666,22 +3666,6 @@
 "area": "73.71㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538804058/149891011/x1030H100538804058.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
-"name": "東京都新宿区大久保２ 築25年10ヶ月 11階建",
-"addr": "東京都新宿区大久保２",
-"st": [
-"西早稲田駅 徒歩4分"
-],
-"age": "築25年",
-"rent": "19万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "53.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538701546/163067001/x1030H100538701546.html",
 "ward": "新宿区",
 "src": "goo"
 },
@@ -3798,22 +3782,6 @@
 "src": "goo"
 },
 {
-"name": "東京都新宿区百人町１ 築22年11ヶ月 9階建",
-"addr": "東京都新宿区百人町１",
-"st": [
-"新大久保駅 徒歩2分"
-],
-"age": "築22年",
-"rent": "22.70万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "51.37㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100535520649/176160001/x1030H100535520649.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
 "name": "Ｋ．ステートハウス四谷",
 "addr": "東京都新宿区若葉３",
 "st": [
@@ -3826,22 +3794,6 @@
 "area": "69.5㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100535210827/150806001/x1030H100535210827.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
-"name": "東京都新宿区市谷台町 築53年12ヶ月 6階建",
-"addr": "東京都新宿区市谷台町",
-"st": [
-"曙橋駅 徒歩5分"
-],
-"age": "築53年",
-"rent": "19.20万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "56.2㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100534573151/193199002/x1030H100534573151.html",
 "ward": "新宿区",
 "src": "goo"
 },
@@ -4486,22 +4438,6 @@
 "src": "goo"
 },
 {
-"name": "ニュー信濃町ハイツ",
-"addr": "東京都新宿区左門町",
-"st": [
-"四谷三丁目駅 徒歩5分"
-],
-"age": "築47年",
-"rent": "23万円",
-"fee": "20,000円",
-"layout": "3LDK",
-"area": "62.42㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6990971383/00284846/x06990971383.html",
-"ward": "新宿区",
-"src": "goo"
-},
-{
 "name": "エトワール杉本",
 "addr": "東京都新宿区若宮町",
 "st": [
@@ -4630,6 +4566,38 @@
 "src": "goo"
 },
 {
+"name": "グランリヴィエール",
+"addr": "東京都中央区佃２丁目",
+"st": [
+"月島駅 徒歩3分"
+],
+"age": "築24年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "62.06㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13102/1578320005549/157832/x41578320005549.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "グランリヴィエール",
+"addr": "東京都中央区佃２丁目",
+"st": [
+"月島駅 徒歩3分"
+],
+"age": "築24年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "62.09㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13102/1169407932/00265893/x01169407932.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
 "name": "東京都中央区勝どき２丁目 築23年10ヶ月 8階建",
 "addr": "東京都中央区勝どき２丁目",
 "st": [
@@ -4738,38 +4706,6 @@
 "area": "57.98㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100537630418/138663003/x1030H100537630418.html",
-"ward": "中央区",
-"src": "goo"
-},
-{
-"name": "グランリヴィエール",
-"addr": "東京都中央区佃２",
-"st": [
-"月島駅 徒歩3分"
-],
-"age": "築24年",
-"rent": "21万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "62.06㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100536866922/168439002/x1030H100536866922.html",
-"ward": "中央区",
-"src": "goo"
-},
-{
-"name": "グランリヴィエール",
-"addr": "東京都中央区佃２",
-"st": [
-"月島駅 徒歩3分"
-],
-"age": "築24年",
-"rent": "21万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "62.09㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13102/1169407932/00265893/x01169407932.html",
 "ward": "中央区",
 "src": "goo"
 },
@@ -5062,6 +4998,54 @@
 "src": "goo"
 },
 {
+"name": "プラムハイツ",
+"addr": "東京都世田谷区下馬４丁目",
+"st": [
+"学芸大学駅 徒歩15分"
+],
+"age": "築36年",
+"rent": "15.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1345220006769/134522/x41345220006769.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "東京都世田谷区下馬４丁目 築36年10ヶ月 3階建",
+"addr": "東京都世田谷区下馬４丁目",
+"st": [
+"学芸大学駅 徒歩13分"
+],
+"age": "築36年",
+"rent": "15.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1460930078342/146093/x41460930078342.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "東京都世田谷区代沢４丁目 築5年11ヶ月 5階建",
+"addr": "東京都世田谷区代沢４丁目",
+"st": [
+"西太子堂駅 徒歩9分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1517680011664/151768/x41517680011664.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
 "name": "東京都世田谷区池尻４丁目 築6年9ヶ月 4階建",
 "addr": "東京都世田谷区池尻４丁目",
 "st": [
@@ -5126,6 +5110,102 @@
 "src": "goo"
 },
 {
+"name": "東京都世田谷区下馬２丁目 築56年10ヶ月 8階建",
+"addr": "東京都世田谷区下馬２丁目",
+"st": [
+"三軒茶屋駅 徒歩12分"
+],
+"age": "築56年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "51.9㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1517680013673/151768/x41517680013673.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "東京都世田谷区代沢４ 築5年11ヶ月 5階建",
+"addr": "東京都世田谷区代沢４",
+"st": [
+"若林駅 徒歩12分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539818919/169305001/x1030H100539818919.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "ＣＲＥＡＬ三軒茶屋",
+"addr": "東京都世田谷区代沢４",
+"st": [
+"若林駅 徒歩12分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539819601/169305003/x1030H100539819601.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "ＣＲＥＡＬ三軒茶屋",
+"addr": "東京都世田谷区代沢４",
+"st": [
+"若林駅 徒歩12分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539280684/164788001/x1030H100539280684.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "ＣＲＥＡＬ三軒茶屋",
+"addr": "東京都世田谷区代沢４",
+"st": [
+"三軒茶屋駅 徒歩12分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100511374403/167258001/x1030H100511374403.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "東京都世田谷区北沢１ 築37年9ヶ月 5階建",
+"addr": "東京都世田谷区北沢１",
+"st": [
+"下北沢駅 徒歩10分"
+],
+"age": "築37年",
+"rent": "19.80万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "50.22㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100510097942/174505001/x1030H100510097942.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
 "name": "メルヴェーユ代沢",
 "addr": "東京都世田谷区代沢２",
 "st": [
@@ -5158,54 +5238,6 @@
 "src": "goo"
 },
 {
-"name": "ＣＲＥＡＬ三軒茶屋",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"西太子堂駅 徒歩9分"
-],
-"age": "築5年",
-"rent": "22.50万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "54.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100536879133/122740011/x1030H100536879133.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "ＣＲＥＡＬ三軒茶屋",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"西太子堂駅 徒歩9分"
-],
-"age": "築5年",
-"rent": "22.50万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "54.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100514372453/083652004/x1030H100514372453.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区三宿２ 築15年10ヶ月 3階建",
-"addr": "東京都世田谷区三宿２",
-"st": [
-"下北沢駅 徒歩15分"
-],
-"age": "築15年",
-"rent": "19.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "60.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100522827948/152844001/x1030H100522827948.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
 "name": "東京都世田谷区池尻４ 築6年9ヶ月 4階建",
 "addr": "東京都世田谷区池尻４",
 "st": [
@@ -5218,38 +5250,6 @@
 "area": "53.41㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539467187/175236001/x1030H100539467187.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区代沢４ 築5年11ヶ月 5階建",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"西太子堂駅 徒歩9分"
-],
-"age": "築5年",
-"rent": "22.50万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "54.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539405302/076493000/x1030H100539405302.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区北沢１ 築37年9ヶ月 5階建",
-"addr": "東京都世田谷区北沢１",
-"st": [
-"下北沢駅 徒歩10分"
-],
-"age": "築37年",
-"rent": "19.80万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "50.22㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539439679/114665006/x1030H100539439679.html",
 "ward": "世田谷区",
 "src": "goo"
 },
@@ -5270,22 +5270,6 @@
 "src": "goo"
 },
 {
-"name": "プラムハイツ",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"学芸大学駅 徒歩13分"
-],
-"age": "築36年",
-"rent": "15.50万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "45㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100538942360/152915007/x1030H100538942360.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
 "name": "ＳＯＵＴＨＥＲＮ ＶＩＥＷ ＩＫＥＪＩＲＩ",
 "addr": "東京都世田谷区池尻４",
 "st": [
@@ -5298,38 +5282,6 @@
 "area": "53.41㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100537530922/179577012/x1030H100537530922.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "クレスト下北沢",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"下北沢駅 徒歩13分"
-],
-"age": "新築",
-"rent": "21.80万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "49.25㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100537539772/122740011/x1030H100537539772.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "クレスト下北沢",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"下北沢駅 徒歩13分"
-],
-"age": "新築",
-"rent": "21.20万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "47.6㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/1168377234/00275314/x01168377234.html",
 "ward": "世田谷区",
 "src": "goo"
 },
@@ -5377,7 +5329,7 @@
 "layout": "3K",
 "area": "58.52㎡",
 "teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/1109753637/00012229/x01109753637.html",
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/1152468834/00269133/x01152468834.html",
 "ward": "世田谷区",
 "src": "goo"
 },
@@ -5462,22 +5414,6 @@
 "src": "goo"
 },
 {
-"name": "東京都世田谷区池尻４ 築47年5ヶ月 4階建",
-"addr": "東京都世田谷区池尻４",
-"st": [
-"池尻大橋駅 徒歩13分"
-],
-"age": "築47年",
-"rent": "18万円",
-"fee": "8,000円",
-"layout": "3DK",
-"area": "55㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100532324003/169305004/x1030H100532324003.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
 "name": "ＳＯＵＴＨＥＲＮ ＶＩＥＷ ＩＫＥＪＩＲＩ（サザンビュー池尻）",
 "addr": "東京都世田谷区池尻４",
 "st": [
@@ -5490,22 +5426,6 @@
 "area": "53.41㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100531401093/002678000/x1030H100531401093.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "ヒロシハイム",
-"addr": "東京都世田谷区池尻４",
-"st": [
-"池尻大橋駅 徒歩13分"
-],
-"age": "築47年",
-"rent": "18万円",
-"fee": "8,000円",
-"layout": "3DK",
-"area": "55㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100531326800/169305002/x1030H100531326800.html",
 "ward": "世田谷区",
 "src": "goo"
 },
@@ -5622,22 +5542,6 @@
 "src": "goo"
 },
 {
-"name": "ストリームハイツ下馬",
-"addr": "東京都世田谷区下馬１",
-"st": [
-"祐天寺駅 徒歩11分"
-],
-"age": "築39年",
-"rent": "16万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "57.22㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100498561242/140936001/x1030H100498561242.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
 "name": "東京都世田谷区三宿２ 築15年10ヶ月 3階建",
 "addr": "東京都世田谷区三宿２",
 "st": [
@@ -5686,6 +5590,38 @@
 "src": "goo"
 },
 {
+"name": "ヒロシハイム",
+"addr": "東京都世田谷区池尻４丁目",
+"st": [
+"池尻大橋駅 徒歩13分"
+],
+"age": "築47年",
+"rent": "18万円",
+"fee": "8,000円",
+"layout": "3DK",
+"area": "55㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/1186056833/00270840/x01186056833.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "クレスト下北沢",
+"addr": "東京都世田谷区代沢４丁目",
+"st": [
+"下北沢駅 徒歩14分"
+],
+"age": "新築",
+"rent": "21.20万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "47.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/1168377234/00275314/x01168377234.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
 "name": "三宿２丁目テラスハウス",
 "addr": "東京都世田谷区三宿２丁目",
 "st": [
@@ -5718,6 +5654,38 @@
 "src": "goo"
 },
 {
+"name": "シティコープ豊洲",
+"addr": "東京都江東区豊洲１丁目",
+"st": [
+"豊洲駅 徒歩11分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "3LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/31042400000191/3104240/x431042400000191.html",
+"ward": "江東区",
+"src": "goo"
+},
+{
+"name": "シティーコープ豊洲",
+"addr": "東京都江東区豊洲１丁目",
+"st": [
+"越中島駅 徒歩17分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "3LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/1259230138329/125923/x41259230138329.html",
+"ward": "江東区",
+"src": "goo"
+},
+{
 "name": "東京都江東区豊洲１丁目 築45年3ヶ月 14階建",
 "addr": "東京都江東区豊洲１丁目",
 "st": [
@@ -5730,22 +5698,6 @@
 "area": "71.92㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/1521280056361/152128/x41521280056361.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "シティコープ豊洲",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩11分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100539666444/157097003/x1030H100539666444.html",
 "ward": "江東区",
 "src": "goo"
 },
