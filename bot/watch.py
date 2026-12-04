@@ -216,7 +216,7 @@ def p_yahoo(doc):
     for b in doc.select('.ListBukken__item'):
         txt = [T(x) for x in b.select('.ListCassette__txt')]
         addr = next((t for t in txt if t.startswith('東京都')), '')
-        age = next((t.split('/')[0] for t in txt if t.startswith('築') or t.startswith('新築')), '')
+        age = next((t.split('/')[0] for t in txt if re.match(r'築\s*\d|新築(?!.*駅)', t)), '')   # 「築地駅/…」を築年と取り違えない
         st = [t for t in txt if '駅' in t][:1]
         name = T(b.select_one('.ListCassette__ttl__txt'))
         for r in b.select('.ListCassetteRoom__item'):
@@ -319,7 +319,7 @@ def walk(st):
 
 
 POS = re.compile(r'リフォーム済|リノベーション済|リノベ済|後渡|リフォーム[：:]|リフォーム中|リフォーム予定|リフォーム履歴|リノベーション履歴|\d{4}年.{0,12}(?:リフォーム|リノベ)|[、,]\s*リノベーション|内装リフォーム|リフォームで|フルリノベ')
-NEG = re.compile(r'マンション オーナー|相談可|当社に|お任せ|売買|建築|店舗|会社|一戸建て|リフォーム対応|お願いできますか|暮らしたい')
+NEG = re.compile(r'(?:リフォーム|リノベ)[^、。 ]{0,8}(?:物件|マンション)[^、。 ]{0,4}多数|マンション オーナー|相談可|当社に|お任せ|売買|建築|店舗|会社|一戸建て|リフォーム対応|お願いできますか|暮らしたい')
 
 
 def detail(url):
@@ -331,6 +331,7 @@ def detail(url):
         t.decompose()
     t = re.sub(r'\s+', ' ', d.get_text(' '))
     m = re.search(r'築年月?\s*[:：]?\s*(\d{4})年\s*(\d{1,2})月', t)
+    m = m or re.search(r'築年数\s*(?:築\s*\d+\s*年|新築)[^（(]{0,6}[（(]\s*(\d{4})年\s*(\d{1,2})月', t)   # Yahoo は「築22年（2005年08月）」
     rf = ''
     for h in re.finditer(r'.{0,30}(?:リフォーム|リノベ).{0,40}', t):
         s = h.group(0)
@@ -471,7 +472,7 @@ def dump_list(items, seen, verdicts=None):
         m = re.match(r'(\d{4})年(\d{1,2})月築', n or '')
         rf = n.split('改装: ', 1)[1] if '改装: ' in (n or '') else ''
         out.append(dict(w=g['ward'], t=g['town'], c=g['chome'], n=next((x for x in g['names'] if x and '駅' not in x and '階建' not in x), ''),
-                        r=g['rent'], f=g['fee'], a=g['area'], l=g['layout'], ag=min(g['ages']) if g['ages'] else 0,
+                        r=g['rent'], f=g['fee'], a=g['area'], l=g['layout'], ag=min(g['ages']) if g['ages'] else None,
                         wk=min(g['walks']) if g['walks'] else None, s=g['st'], ty='', fl='', sk='-', rk='-',
                         ln={k: v[0] for k, v in g['links'].items()}, p=int(g['ward'] in PRIORITY),
                         m=int((g['ward'], g['town']) in {('目黒区', '五本木'), ('世田谷区', '下馬')}),

@@ -24,6 +24,7 @@ h1{font-size:clamp(22px,3.4vw,30px);font-weight:900;margin:0;letter-spacing:.01e
 .upd b{font-family:var(--num);font-weight:600;color:var(--accent)}
 .upd #ago{color:var(--fg)}
 .upd .every{color:var(--muted);font-size:.9em}
+.tag.rec{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 .lead{margin:6px 0 0;color:var(--muted);max-width:70ch}
 .sum{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
 .sum b{font-family:var(--num);font-size:24px;font-weight:600}
@@ -80,7 +81,7 @@ select,input[type=search]{font:inherit;font-size:13px;color:var(--fg);background
   <header>
     <h1>対象町名の賃貸リスト</h1>
     <p class="upd">最終更新 <b>__DATE__</b><span id="ago"></span><span class="every">3時間おき（0・9・12・15・18・21時ごろ）に更新</span></p>
-    <p class="lead">写真の町名にある、2LDK以上・45㎡以上・家賃23万円以下の部屋です。定期借家、旧耐震の建物、築30年以上でリフォーム・リノベの記載がない部屋は除いています。品川区・目黒区・渋谷区・港区を先に並べています。</p>
+    <p class="lead">写真の町名にある、2LDK以上・45㎡以上・家賃23万円以下の部屋です。定期借家、旧耐震の建物、築30年以上でリフォーム・リノベの記載がない部屋は除いています。割安さ・駅の近さ・築年数・広さ・区で点数をつけ、おすすめ順に並べています。</p>
   </header>
   <div class="sum"><div><b id="cnt">0</b> <span>件表示 / 新耐震の部屋 全__TOTAL__件</span></div><span>掲載元 SUUMO / LIFULL HOME'S / at home / CHINTAI / goo / Yahoo!不動産</span></div>
   <section class="panel" aria-label="絞り込み">
@@ -103,7 +104,7 @@ select,input[type=search]{font:inherit;font-size:13px;color:var(--fg);background
       <label class="f"><input type="checkbox" id="showout"> 外した物件を表示（<span id="outn">0</span>件）</label>
       <label class="f">サイト <select id="site"><option value="">すべて</option><option>SUUMO</option><option>HOME'S</option><option>at home</option><option>CHINTAI</option><option>goo</option><option>Yahoo</option></select></label>
       <label class="f">検索 <input type="search" id="q" placeholder="建物名・駅名"></label>
-      <label class="f">並び順 <select id="sort"><option value="pri">優先区 → 安い順</option><option value="new">新着順</option><option value="total">総額が安い順</option><option value="area">広い順</option><option value="unit">㎡単価が安い順</option><option value="walk">駅が近い順</option><option value="age">築浅順</option></select></label>
+      <label class="f">並び順 <select id="sort"><option value="rec">おすすめ順</option><option value="pri">優先区 → 安い順</option><option value="new">新着順</option><option value="total">総額が安い順</option><option value="area">広い順</option><option value="unit">㎡単価が安い順</option><option value="walk">駅が近い順</option><option value="age">築浅順</option></select></label>
     </div>
   </section>
   <div class="list" id="list"></div>
@@ -112,6 +113,7 @@ select,input[type=search]{font:inherit;font-size:13px;color:var(--fg);background
     <strong>確認していただきたいこと</strong>
     <ul>
       <li>__DATE__時点の掲載情報です。空室状況と条件は変わるので、問い合わせ前に各サイトの詳細ページで確認してください。</li>
+      <li>おすすめ度は100点満点です（管理費込みの㎡単価35点、駅からの徒歩25点、築年数20点、広さ10点、区10点。耐震を要確認の部屋は10点引き）。上位10件に「おすすめ」と付けています。日当たりや設備などは見ていません。</li>
       <li>定期借家は一覧の表示をもとに除外しています。契約形態は詳細ページでも確認してください。</li>
       <li>家賃23万円は管理費を含めずに判定しています。管理費込みで見る場合は「管理費込みで判定」を選んでください。</li>
       <li>同じ町丁目で家賃・面積・間取りが同じ掲載は、同じ部屋とみなして1件にまとめています。同じ建物の別の階が1件にまとまる場合があります。</li>
@@ -148,6 +150,14 @@ function fillTowns(){const cur=$('town').value;const m={};DATA.filter(d=>active.
  $('town').innerHTML='<option value="">すべて</option>'+Object.keys(m).sort((a,b)=>WARDS.indexOf(a.split(' ')[0])-WARDS.indexOf(b.split(' ')[0])||a.localeCompare(b,'ja')).map(k=>`<option value="${esc(k)}">${esc(k)}（${m[k]}）</option>`).join('');
  if(m[cur])$('town').value=cur;}
 const total=d=>d.r+d.f/10000;
+// おすすめ度（100点満点）: 割安さ35・駅近25・築浅20・広さ10・区10。配点を変えるときは W を直す
+const W={unit:35,walk:25,age:20,area:10,ward:10};
+const cl=v=>Math.max(0,Math.min(1,v)),unit=d=>total(d)/d.a;
+const us=DATA.map(unit).sort((a,b)=>a-b),uq=q=>us[Math.floor((us.length-1)*q)],U0=uq(.05),U1=uq(.95),UC=uq(.25);
+DATA.forEach(d=>{d.sc=Math.round(W.unit*(U1>U0?cl((U1-unit(d))/(U1-U0)):0)+W.walk*(d.wk==null?0:cl((15-d.wk)/12))+W.age*(d.ag==null?0:cl((35-d.ag)/30))
+  +W.area*cl((d.a-45)/20)+W.ward*(HL.includes(d.w)?1:PRI.includes(d.w)?.6:0)-(d.gr?10:0));
+ d.why=[unit(d)<=UC?'㎡単価が安い':'',d.wk!=null&&d.wk<=5?'駅'+d.wk+'分':'',d.ag!=null&&d.ag<=10?(d.ag?'築'+d.ag+'年':'新築'):'',d.a>=60?'60㎡以上':'',PRI.includes(d.w)?'優先区':''].filter(Boolean);});
+let TOP=new Set();
 function filtered(){const rent=+$('rent').value,area=+$('area').value,wk=+$('walk').value,ag=+$('age').value,town=$('town').value,site=$('site').value,q=$('q').value.trim();
  const so=$('showout').checked;const out=DATA.filter(d=>{if(isOut(d)!==so)return false;if(!active.has(d.w))return false;if(town&&d.w+' '+d.t!==town)return false;
   if(($('incl').checked?total(d):d.r)>rent)return false;if(d.a<area)return false;
@@ -155,17 +165,17 @@ function filtered(){const rent=+$('rent').value,area=+$('area').value,wk=+$('wal
   if(d.ag>=+$('rfr').value&&!d.rf)return false;if($('nogr').checked&&d.gr)return false;if($('ldk').checked&&!/L/.test(d.l))return false;if($('fav').checked&&!favs.has(idOf(d)))return false;
   if(site&&!d.ln[site])return false;if(q&&!(d.n+d.s.join(' ')+d.t).includes(q))return false;return true;});
  const s=$('sort').value,nz=v=>v==null?9999:v;
- const by={new:(a,b)=>(b.d||'').localeCompare(a.d||'')||total(a)-total(b),pri:(a,b)=>WARDS.indexOf(a.w)-WARDS.indexOf(b.w)||total(a)-total(b),total:(a,b)=>total(a)-total(b),area:(a,b)=>b.a-a.a,unit:(a,b)=>total(a)/a.a-total(b)/b.a,walk:(a,b)=>nz(a.wk)-nz(b.wk)||total(a)-total(b),age:(a,b)=>nz(a.ag)-nz(b.ag)||total(a)-total(b)}[s];
+ const by={rec:(a,b)=>b.sc-a.sc||total(a)-total(b),new:(a,b)=>(b.d||'').localeCompare(a.d||'')||total(a)-total(b),pri:(a,b)=>WARDS.indexOf(a.w)-WARDS.indexOf(b.w)||total(a)-total(b),total:(a,b)=>total(a)-total(b),area:(a,b)=>b.a-a.a,unit:(a,b)=>total(a)/a.a-total(b)/b.a,walk:(a,b)=>nz(a.wk)-nz(b.wk)||total(a)-total(b),age:(a,b)=>nz(a.ag)-nz(b.ag)||total(a)-total(b)}[s];
  return out.sort(by);}
 const BASE='2026-11-06',md=s=>s?+s.slice(5,7)+'/'+ +s.slice(8,10)+(s.length>10?' '+ +s.slice(11,13)+'時':''):'',isNew=d=>d.d&&d.d>BASE&&(Date.now()-new Date(d.d.slice(0,10)+'T00:00'))/864e5<=7;
 function card(d){const id=idOf(d);const links=Object.entries(d.ln).map(([k,u])=>`<a class="go" href="${esc(u)}" target="_blank" rel="noopener">${esc(k)}</a>`).join('');
  const dep=[d.sk&&d.sk!=='-'?'敷 '+d.sk:'',d.rk&&d.rk!=='-'?'礼 '+d.rk:''].filter(Boolean).join(' / ');
  return `<article class="item${HL.includes(d.w)?' hl':''}"><div class="price"><b>${d.r}<i>万円</i></b><div>管理費 ${d.f?d.f.toLocaleString()+'円':'なし・不明'}</div><div>総額 ${total(d).toFixed(2).replace(/0$/,'')}万円</div></div>
- <div><div class="name"><span class="tag${HL.includes(d.w)?' hl':''}">${esc(d.w)}</span>${isNew(d)?`<span class="tag m">新着 ${md(d.d)}</span>`:''}${d.gr?'<span class="tag w">耐震を要確認</span>':''}${esc(d.n||'建物名なし')}</div>
- <div class="spec"><span><strong>${esc(d.l)}</strong></span><span><strong>${d.a}</strong>㎡</span><span>${d.ym?esc(d.ym)+'築（築'+d.ag+'年）':d.ag===0?'新築':'築'+d.ag+'年'}</span>${d.ty?`<span>${esc(d.ty)}</span>`:''}${d.fl?`<span>${esc(d.fl)}</span>`:''}</div>
- <div class="sub">${esc(d.t)}${d.c?esc(d.c)+'丁目':''}${dep?' ・ '+esc(dep):''}</div><div class="sub">${esc(d.s.join(' ／ '))}</div><div class="sub">${d.d&&d.d>BASE?'見つけた日 '+md(d.d):md(BASE)+'以前から掲載'}</div>${d.rf?`<div class="sub rf">改装の記載: ${esc(d.rf)}</div>`:''}</div>
+ <div><div class="name"><span class="tag${HL.includes(d.w)?' hl':''}">${esc(d.w)}</span>${TOP.has(d.k)?'<span class="tag rec">おすすめ</span>':''}${isNew(d)?`<span class="tag m">新着 ${md(d.d)}</span>`:''}${d.gr?'<span class="tag w">耐震を要確認</span>':''}${esc(d.n||'建物名なし')}</div>
+ <div class="spec"><span><strong>${esc(d.l)}</strong></span><span><strong>${d.a}</strong>㎡</span><span>${d.ym?esc(d.ym)+'築（築'+d.ag+'年）':d.ag==null?'築年不明':d.ag===0?'新築':'築'+d.ag+'年'}</span>${d.ty?`<span>${esc(d.ty)}</span>`:''}${d.fl?`<span>${esc(d.fl)}</span>`:''}</div>
+ <div class="sub">${esc(d.t)}${d.c?esc(d.c)+'丁目':''}${dep?' ・ '+esc(dep):''}</div><div class="sub">${esc(d.s.join(' ／ '))}</div><div class="sub">${d.d&&d.d>BASE?'見つけた日 '+md(d.d):md(BASE)+'以前から掲載'}</div><div class="sub">おすすめ度 <strong>${d.sc}</strong>点${d.why.length?'（'+esc(d.why.join('・'))+'）':''}</div>${d.rf?`<div class="sub rf">改装の記載: ${esc(d.rf)}</div>`:''}</div>
  <div class="acts">${links}<button type="button" class="star" data-id="${esc(id)}" aria-pressed="${favs.has(id)}">${favs.has(id)?'保存済み':'保存'}</button>${isOut(d)?(EXCL.has(d.k)?`<a class="nope" data-back="${esc(d.k)}" href="${esc(issueUrl('戻す',d))}" target="_blank" rel="noopener">戻す</a>`:`<a class="nope" data-back="${esc(d.k)}" href="#">戻す</a>`):`<a class="nope" data-out="${esc(d.k)}" href="${esc(issueUrl('いらない',d))}" target="_blank" rel="noopener">いらない</a>`}</div></article>`;}
-function render(){const r=filtered();$('cnt').textContent=r.length.toLocaleString();$('outn').textContent=DATA.filter(isOut).length;
+function render(){TOP=new Set(DATA.filter(d=>!isOut(d)).sort((a,b)=>b.sc-a.sc||total(a)-total(b)).slice(0,10).map(d=>d.k));const r=filtered();$('cnt').textContent=r.length.toLocaleString();$('outn').textContent=DATA.filter(isOut).length;
  $('list').innerHTML=r.length?r.slice(0,shown).map(card).join(''):`<div class="empty">${$('showout').checked?'外した物件はありません。':'条件に合う部屋がありません。家賃や広さの条件を緩めてください。'}</div>`;
  $('more').hidden=r.length<=shown;}
 function reset(){shown=50;render();}
