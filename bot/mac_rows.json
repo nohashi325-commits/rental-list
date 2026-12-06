@@ -1,9 +1,9 @@
 {
-"at": "2026-12-06T15:55",
+"at": "2026-12-06T17:48",
 "status": {
 "goo": "ok"
 },
-"total": 2311,
+"total": 2361,
 "rows": [
 {
 "name": "シャルム武蔵小山",
@@ -4818,6 +4818,438 @@
 "area": "56.38㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/4/13102/1476490239668/147649/x41476490239668.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "パートナーシップアパートメント",
+"addr": "東京都中央区新川２",
+"st": [
+"八丁堀駅 徒歩5分"
+],
+"age": "築21年",
+"rent": "22.30万円",
+"fee": "17,000円",
+"layout": "2LDK",
+"area": "53.22㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100540595550/171646003/x1030H100540595550.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "パートナーシップアパートメント",
+"addr": "東京都中央区新川２",
+"st": [
+"茅場町駅 徒歩3分"
+],
+"age": "築21年",
+"rent": "22.30万円",
+"fee": "17,000円",
+"layout": "2LDK",
+"area": "53.22㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100540087910/147051001/x1030H100540087910.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区入船１ 築26年10ヶ月 12階建",
+"addr": "東京都中央区入船１",
+"st": [
+"八丁堀駅 徒歩3分"
+],
+"age": "築26年",
+"rent": "23万円",
+"fee": "20,000円",
+"layout": "2LDK",
+"area": "56.12㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100540119162/185672001/x1030H100540119162.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区新川２ 築21年8ヶ月 地上12階地下1階建",
+"addr": "東京都中央区新川２",
+"st": [
+"八丁堀駅 徒歩6分"
+],
+"age": "築21年",
+"rent": "22.30万円",
+"fee": "17,000円",
+"layout": "2LDK",
+"area": "53.22㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100540081044/172575001/x1030H100540081044.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "トーキョーオーディアム",
+"addr": "東京都中央区勝どき２",
+"st": [
+"勝どき駅 徒歩3分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.38㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100539900592/167919001/x1030H100539900592.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "トーキョーオーディアム",
+"addr": "東京都中央区勝どき２",
+"st": [
+"勝どき駅 徒歩3分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.36㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100531350003/132735002/x1030H100531350003.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東急ドエル・アルス月島アール・モード",
+"addr": "東京都中央区佃３",
+"st": [
+"月島駅 徒歩1分"
+],
+"age": "築25年",
+"rent": "21.50万円",
+"fee": "20,000円",
+"layout": "2LDK",
+"area": "56.31㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100538423304/014452003/x1030H100538423304.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区月島３ 築22年12ヶ月 地上10階地下1階建",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩5分"
+],
+"age": "築22年",
+"rent": "21.50万円",
+"fee": "14,000円",
+"layout": "2LDK",
+"area": "57.98㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100537630418/138663003/x1030H100537630418.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区佃２ 築24年6ヶ月 地上7階地下1階建",
+"addr": "東京都中央区佃２",
+"st": [
+"月島駅 徒歩3分"
+],
+"age": "築24年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "62.06㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100536960759/188777001/x1030H100536960759.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区勝どき２ 築23年10ヶ月 8階建",
+"addr": "東京都中央区勝どき２",
+"st": [
+"勝どき駅 徒歩3分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.38㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100536157017/193199002/x1030H100536157017.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区月島３ 築20年9ヶ月 10階建",
+"addr": "東京都中央区月島３",
+"st": [
+"勝どき駅 徒歩6分"
+],
+"age": "築20年",
+"rent": "22.90万円",
+"fee": "14,000円",
+"layout": "2LDK",
+"area": "65.01㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100536068587/130607001/x1030H100536068587.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区勝どき２ 築23年10ヶ月 地上8階地下1階建",
+"addr": "東京都中央区勝どき２",
+"st": [
+"勝どき駅 徒歩3分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.38㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100535578047/138663001/x1030H100535578047.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "プレミスト明石町",
+"addr": "東京都中央区明石町",
+"st": [
+"月島駅 徒歩8分"
+],
+"age": "築14年",
+"rent": "22.80万円",
+"fee": "16,000円",
+"layout": "2LDK",
+"area": "50.47㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100535390900/170933001/x1030H100535390900.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区湊３ 築22年4ヶ月 14階建",
+"addr": "東京都中央区湊３",
+"st": [
+"新富町駅 徒歩3分"
+],
+"age": "築22年",
+"rent": "22.30万円",
+"fee": "20,000円",
+"layout": "2LDK",
+"area": "49.14㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100535308045/180680001/x1030H100535308045.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "メロディハイム銀座東",
+"addr": "東京都中央区湊３",
+"st": [
+"新富町駅 徒歩4分"
+],
+"age": "築27年",
+"rent": "23万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "58.63㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100534413078/121218001/x1030H100534413078.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区佃２ 築24年6ヶ月 7階建",
+"addr": "東京都中央区佃２",
+"st": [
+"月島駅 徒歩5分"
+],
+"age": "築24年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "62.06㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100532309244/176807001/x1030H100532309244.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区日本橋茅場町３ 築18年10ヶ月 10階建",
+"addr": "東京都中央区日本橋茅場町３",
+"st": [
+"茅場町駅 徒歩2分"
+],
+"age": "築18年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "49.44㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100531636286/187505003/x1030H100531636286.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "オーベル月島リバージュグラン",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩8分"
+],
+"age": "築25年",
+"rent": "19.80万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "46.57㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100531668912/145338001/x1030H100531668912.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "サングランパ",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩3分"
+],
+"age": "築25年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "66.56㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100530888764/175002026/x1030H100530888764.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "サングランパ",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩3分"
+],
+"age": "築25年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2SLDK",
+"area": "65.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100528494124/138683009/x1030H100528494124.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "サングランパ",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩4分"
+],
+"age": "築25年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2SLDK",
+"area": "65.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100530888760/175002026/x1030H100530888760.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "グランヴァンデュヴェール東京",
+"addr": "東京都中央区日本橋茅場町３",
+"st": [
+"茅場町駅 徒歩2分"
+],
+"age": "築18年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "49.44㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100530743315/175002026/x1030H100530743315.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "レジデンスシャルマン月島",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩5分"
+],
+"age": "築22年",
+"rent": "22.90万円",
+"fee": "14,000円",
+"layout": "2LDK",
+"area": "65.01㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100529843326/006121051/x1030H100529843326.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区月島１ 築36年10ヶ月 地上13階地下2階建",
+"addr": "東京都中央区月島１",
+"st": [
+"月島駅 徒歩4分"
+],
+"age": "築36年",
+"rent": "22.30万円",
+"fee": "15,000円",
+"layout": "3LDK",
+"area": "52.63㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100529534547/142459001/x1030H100529534547.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "東京都中央区月島３ 築25年5ヶ月 10階建",
+"addr": "東京都中央区月島３",
+"st": [
+"月島駅 徒歩5分"
+],
+"age": "築25年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2SLDK",
+"area": "65.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100528276035/176807001/x1030H100528276035.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "スタジオデン勝どき",
+"addr": "東京都中央区勝どき３",
+"st": [
+"勝どき駅 徒歩3分"
+],
+"age": "築22年",
+"rent": "20.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "50.1㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13102/030H100524163341/191911001/x1030H100524163341.html",
+"ward": "中央区",
+"src": "goo"
+},
+{
+"name": "ウィンド湊",
+"addr": "東京都中央区湊２丁目",
+"st": [
+"新富町駅 徒歩8分"
+],
+"age": "築38年",
+"rent": "20万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "51.42㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13102/6990936744/00013692/x06990936744.html",
 "ward": "中央区",
 "src": "goo"
 },
