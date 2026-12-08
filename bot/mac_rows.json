@@ -1,9 +1,9 @@
 {
-"at": "2026-12-08T19:35",
+"at": "2026-12-08T20:49",
 "status": {
 "goo": "ok"
 },
-"total": 2153,
+"total": 2317,
 "rows": [
 {
 "name": "シャルム武蔵小山",
@@ -2678,6 +2678,614 @@
 "src": "goo"
 },
 {
+"name": "西原三丁目貸家",
+"addr": "東京都渋谷区西原３",
+"st": [
+"代々木上原駅 徒歩6分"
+],
+"age": "築47年",
+"rent": "19万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "51.88㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100528779855/007113000/x1030H100528779855.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "代々木クレスト",
+"addr": "東京都渋谷区西原１",
+"st": [
+"初台駅 徒歩12分"
+],
+"age": "築34年",
+"rent": "19.40万円",
+"fee": "16,000円",
+"layout": "2LDK",
+"area": "51.05㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100525196672/191911001/x1030H100525196672.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "代々木伊藤ローヤルコーポ",
+"addr": "東京都渋谷区代々木１",
+"st": [
+"代々木駅 徒歩4分"
+],
+"age": "築43年",
+"rent": "21万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "49.1㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100489823763/073424000/x1030H100489823763.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "幡ヶ谷ゴールデンマンション",
+"addr": "東京都渋谷区幡ヶ谷１",
+"st": [
+"幡ヶ谷駅 徒歩1分"
+],
+"age": "築54年",
+"rent": "19.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.19㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13113/030H100384354162/084485000/x1030H100384354162.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "東京都渋谷区本町１丁目 築56年10ヶ月 8階建",
+"addr": "東京都渋谷区本町１丁目",
+"st": [
+"幡ヶ谷駅 徒歩3分"
+],
+"age": "築56年",
+"rent": "14.70万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "48.52㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13113/1136749526/00281739/x01136749526.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "ブッシュクローバー",
+"addr": "東京都渋谷区初台２丁目",
+"st": [
+"初台駅 徒歩6分"
+],
+"age": "築38年",
+"rent": "18.90万円",
+"fee": "6,000円",
+"layout": "3DK",
+"area": "56.23㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13113/1122162720/00278753/x01122162720.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "メイプルベル渋谷本町（新宿五丁目駅１０分）",
+"addr": "東京都渋谷区本町５丁目",
+"st": [
+"西新宿五丁目駅 徒歩10分"
+],
+"age": "築12年",
+"rent": "19.50万円",
+"fee": "6,500円",
+"layout": "2LDK",
+"area": "53.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13113/6992478196/00276743/x06992478196.html",
+"ward": "渋谷区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟",
+"addr": "東京都港区海岸３丁目",
+"st": [
+"芝浦ふ頭駅 徒歩6分"
+],
+"age": "築33年",
+"rent": "21.45万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1070950165190/107095/x41070950165190.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟",
+"addr": "東京都港区海岸３丁目",
+"st": [
+"芝浦ふ頭駅 徒歩6分"
+],
+"age": "築33年",
+"rent": "21.02万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1507360044004/150736/x41507360044004.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟",
+"addr": "東京都港区海岸３丁目",
+"st": [
+"芝浦ふ頭駅 徒歩6分"
+],
+"age": "築33年",
+"rent": "21.13万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1562630011204/156263/x41562630011204.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ライオンズマンション白金台",
+"addr": "東京都港区白金台１丁目",
+"st": [
+"白金高輪駅 徒歩7分"
+],
+"age": "築27年",
+"rent": "22万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "48.26㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1588580000426/158858/x41588580000426.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "グランドメゾン田町",
+"addr": "東京都港区芝浦２丁目",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築44年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13103/1507360042941/150736/x41507360042941.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"田町駅 徒歩12分"
+],
+"age": "築33年",
+"rent": "21.09万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540872549/184032002/x1030H100540872549.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"田町駅 徒歩12分"
+],
+"age": "築33年",
+"rent": "21.13万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537880647/182696001/x1030H100537880647.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟 （３０２号室）",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩8分"
+],
+"age": "築33年",
+"rent": "21.02万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540907457/175002013/x1030H100540907457.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟 （３０７号室）",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩8分"
+],
+"age": "築33年",
+"rent": "21.09万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540907462/175002013/x1030H100540907462.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩8分"
+],
+"age": "築33年",
+"rent": "21.09万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540907929/175002061/x1030H100540907929.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟 （５０９号室）",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩8分"
+],
+"age": "築33年",
+"rent": "21.45万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540907466/175002013/x1030H100540907466.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩8分"
+],
+"age": "築33年",
+"rent": "21.45万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540907941/175002061/x1030H100540907941.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩5分"
+],
+"age": "築33年",
+"rent": "21万円",
+"fee": "0円",
+"layout": "3LDK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100540563655/181370001/x1030H100540563655.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区海岸３ 築33年1ヶ月 12階建",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩5分"
+],
+"age": "築33年",
+"rent": "21.10万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/6993034405/00274638/x06993034405.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "高輪ホワイトマンション",
+"addr": "東京都港区高輪２",
+"st": [
+"泉岳寺駅 徒歩1分"
+],
+"age": "築54年",
+"rent": "15万円",
+"fee": "15,000円",
+"layout": "3DK",
+"area": "46.1㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100539897497/167919001/x1030H100539897497.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "高輪ホワイトマンション",
+"addr": "東京都港区高輪２",
+"st": [
+"泉岳寺駅 徒歩1分"
+],
+"age": "築54年",
+"rent": "15万円",
+"fee": "15,000円",
+"layout": "3DK",
+"area": "46.1㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100538370240/062459019/x1030H100538370240.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ビレッジハウス芝浦タワー１号棟 （１１０４号室）",
+"addr": "東京都港区海岸３",
+"st": [
+"芝浦ふ頭駅 徒歩8分"
+],
+"age": "築33年",
+"rent": "21.13万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "60.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100538176413/175002069/x1030H100538176413.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区高輪２ 築54年10ヶ月 13階建",
+"addr": "東京都港区高輪２",
+"st": [
+"泉岳寺駅 徒歩1分"
+],
+"age": "築54年",
+"rent": "15万円",
+"fee": "15,000円",
+"layout": "3K",
+"area": "46.1㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537662520/193199002/x1030H100537662520.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "藤和シティスクエア三田サウスウイング",
+"addr": "東京都港区三田２",
+"st": [
+"三田駅 徒歩7分"
+],
+"age": "築30年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "57.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537067836/176112001/x1030H100537067836.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "藤和シティスクエア三田サウスウイング（トウワシティスクエアミタサウスウ",
+"addr": "東京都港区三田２",
+"st": [
+"三田駅 徒歩7分"
+],
+"age": "築30年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "57.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100537135254/155269002/x1030H100537135254.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "グランドメゾン田町",
+"addr": "東京都港区芝浦２",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築43年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100535225470/184032002/x1030H100535225470.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "グランドメゾン田町",
+"addr": "東京都港区芝浦２",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築43年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100535004352/123005003/x1030H100535004352.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区芝浦２ 築43年12ヶ月 14階建",
+"addr": "東京都港区芝浦２",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築43年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100534572791/193199002/x1030H100534572791.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "高輪ホワイトマンション",
+"addr": "東京都港区高輪２",
+"st": [
+"泉岳寺駅 徒歩1分"
+],
+"age": "築54年",
+"rent": "19.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "46.07㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100530102267/000389A94/x1030H100530102267.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "庚申ビル",
+"addr": "東京都港区虎ノ門３",
+"st": [
+"神谷町駅 徒歩2分"
+],
+"age": "築68年",
+"rent": "21万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "53.55㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100527121577/009717000/x1030H100527121577.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ヴィラ白金",
+"addr": "東京都港区白金６",
+"st": [
+"白金台駅 徒歩15分"
+],
+"age": "築45年",
+"rent": "22.70万円",
+"fee": "3,000円",
+"layout": "3LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100523339992/019958000/x1030H100523339992.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "グランドパレス田町",
+"addr": "東京都港区芝浦４",
+"st": [
+"田町駅 徒歩9分"
+],
+"age": "築45年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "54.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100519692016/013419000/x1030H100519692016.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "ＣＯＮＴＥＬ ＭＩＮＡＭＩＡＺＡＢＵ",
+"addr": "東京都港区南麻布１",
+"st": [
+"麻布十番駅 徒歩8分"
+],
+"age": "築6年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "47.8㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13103/030H100515466828/071816068/x1030H100515466828.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "グランドメゾン田町",
+"addr": "東京都港区芝浦２丁目",
+"st": [
+"田町駅 徒歩10分"
+],
+"age": "築37年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/6992833285/00275783/x06992833285.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区高輪２丁目 築56年9ヶ月 8階建",
+"addr": "東京都港区高輪２丁目",
+"st": [
+"泉岳寺駅 徒歩7分"
+],
+"age": "築56年",
+"rent": "18万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "59.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/3093575401/00310340/x03093575401.html",
+"ward": "港区",
+"src": "goo"
+},
+{
+"name": "東京都港区西麻布２丁目 築55年5ヶ月 5階建",
+"addr": "東京都港区西麻布２丁目",
+"st": [
+"六本木駅 徒歩14分"
+],
+"age": "築55年",
+"rent": "21.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "66㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13103/6989503294/00108392/x06989503294.html",
+"ward": "港区",
+"src": "goo"
+},
+{
 "name": "ヴァンヴェ一ル新宿",
 "addr": "東京都新宿区大久保１丁目",
 "st": [
@@ -4518,6 +5126,22 @@
 "src": "goo"
 },
 {
+"name": "ＳＯＵＴＨＥＲＮ ＶＩＥＷ ＩＫＥＪＩＲＩ",
+"addr": "東京都世田谷区池尻４",
+"st": [
+"池尻大橋駅 徒歩9分"
+],
+"age": "築6年",
+"rent": "21.80万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "53.41㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100537530922/179577012/x1030H100537530922.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
 "name": "オーベルジュ三宿",
 "addr": "東京都世田谷区三宿１",
 "st": [
@@ -4787,6 +5411,38 @@
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/6991903788/00140626/x06991903788.html",
 "ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "シティコープ豊洲",
+"addr": "東京都江東区豊洲１丁目",
+"st": [
+"豊洲駅 徒歩11分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "3LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/31042400000191/3104240/x431042400000191.html",
+"ward": "江東区",
+"src": "goo"
+},
+{
+"name": "シティーコープ豊洲",
+"addr": "東京都江東区豊洲１丁目",
+"st": [
+"越中島駅 徒歩17分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "3LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/1259230138329/125923/x41259230138329.html",
+"ward": "江東区",
 "src": "goo"
 },
 {
