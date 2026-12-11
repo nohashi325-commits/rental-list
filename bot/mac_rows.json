@@ -1,9 +1,9 @@
 {
-"at": "2026-12-11T13:15",
+"at": "2026-12-12T01:24",
 "status": {
 "goo": "ok"
 },
-"total": 2368,
+"total": 2330,
 "rows": [
 {
 "name": "アイルサイドテラス",
@@ -5122,54 +5122,6 @@
 "area": "45㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539479074/066835001/x1030H100539479074.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "クリアル三軒茶屋",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"西太子堂駅 徒歩9分"
-],
-"age": "築5年",
-"rent": "22.50万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "54.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100538941741/152915007/x1030H100538941741.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "クリアル三軒茶屋",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"西太子堂駅 徒歩9分"
-],
-"age": "築5年",
-"rent": "22.50万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "54.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1259230119394/125923/x41259230119394.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "プラムハイツ",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"学芸大学駅 徒歩13分"
-],
-"age": "築36年",
-"rent": "15.50万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "45㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100538942360/152915007/x1030H100538942360.html",
 "ward": "世田谷区",
 "src": "goo"
 },
