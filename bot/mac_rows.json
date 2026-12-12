@@ -1,9 +1,9 @@
 {
-"at": "2026-12-12T01:24",
+"at": "2026-12-12T09:15",
 "status": {
 "goo": "ok"
 },
-"total": 2330,
+"total": 2152,
 "rows": [
 {
 "name": "アイルサイドテラス",
@@ -5126,6 +5126,54 @@
 "src": "goo"
 },
 {
+"name": "クリアル三軒茶屋",
+"addr": "東京都世田谷区代沢４",
+"st": [
+"西太子堂駅 徒歩9分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100538941741/152915007/x1030H100538941741.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "クリアル三軒茶屋",
+"addr": "東京都世田谷区代沢４",
+"st": [
+"西太子堂駅 徒歩9分"
+],
+"age": "築5年",
+"rent": "22.50万円",
+"fee": "12,000円",
+"layout": "2LDK",
+"area": "54.51㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1259230119394/125923/x41259230119394.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "プラムハイツ",
+"addr": "東京都世田谷区下馬４",
+"st": [
+"学芸大学駅 徒歩13分"
+],
+"age": "築36年",
+"rent": "15.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100538942360/152915007/x1030H100538942360.html",
+"ward": "世田谷区",
+"src": "goo"
+},
+{
 "name": "ＳＯＵＴＨＥＲＮ ＶＩＥＷ ＩＫＥＪＩＲＩ",
 "addr": "東京都世田谷区池尻４",
 "st": [
@@ -5474,70 +5522,6 @@
 "area": "71.92㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100540719593/076493000/x1030H100540719593.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩9分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "2LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100524081067/130977001/x1030H100524081067.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩10分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100520203620/138663003/x1030H100520203620.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "シティーコープ豊洲",
-"addr": "東京都江東区豊洲１丁目",
-"st": [
-"越中島駅 徒歩17分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/1259230138329/125923/x41259230138329.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１丁目 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１丁目",
-"st": [
-"豊洲駅 徒歩11分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/1521280056361/152128/x41521280056361.html",
 "ward": "江東区",
 "src": "goo"
 }
