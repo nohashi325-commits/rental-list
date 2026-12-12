@@ -1,9 +1,9 @@
 {
-"at": "2026-12-12T16:49",
+"at": "2026-12-12T19:03",
 "status": {
 "goo": "ok"
 },
-"total": 2371,
+"total": 2325,
 "rows": [
 {
 "name": "東京都品川区荏原２ 築41年5ヶ月 10階建",
@@ -4899,22 +4899,6 @@
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13102/6990936744/00013692/x06990936744.html",
 "ward": "中央区",
-"src": "goo"
-},
-{
-"name": "コートウィスタリア",
-"addr": "東京都世田谷区北沢１",
-"st": [
-"下北沢駅 徒歩10分"
-],
-"age": "築37年",
-"rent": "19.80万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "50.22㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100541567492/182449001/x1030H100541567492.html",
-"ward": "世田谷区",
 "src": "goo"
 },
 {
