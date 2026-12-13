@@ -16,6 +16,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CLOUD = bool(os.environ.get('GITHUB_ACTIONS'))   # GitHub Actions で動いているとき（リポジトリの bot/ にある）
 SEEN = os.path.join(HERE, 'seen.json')
 MAC_ROWS = os.path.join(HERE, 'mac_rows.json')   # Mac が読んだ条件内の部屋（クラウドからは断られる・途中で止められるサイトの分）
+INTERIOR = os.path.join(HERE, 'interior.json')   # 詳細ページで読んだ内装・設備の記録 {key: {src: 読んだサイト, f: 設備, rf: 改装の記載}}
+# 内装の記載を読む場所。Yahoo の「人気の特徴・設備」は、その部屋に無い設備も薄い字で並ぶので読まない
+FACILITY = {'SUUMO': '#bkdt-option', 'CHINTAI': '.c-room-detail-info', 'Yahoo': '[class^="DetailFacility"]'}
+FEATURES = {'システムキッチン': r'システムキッチン', '対面キッチン': r'対面(?:式)?キッチン|カウンターキッチン', 'コンロ3口以上': r'(?:コンロ)?[3３]口(?:以上)?(?:コンロ)?|[3３]口以上',
+            '食洗機': r'食器?洗(?:い|浄)?(?:乾燥)?機|食洗機', '追い焚き': r'追い?[焚炊だ]き|オートバス', '浴室乾燥機': r'浴室(?:換気)?乾燥', '独立洗面台': r'独立洗面|洗面所独立|洗面化粧台',
+            '温水洗浄便座': r'温水洗浄便座|ウォシュレット', '床暖房': r'床暖房', 'フローリング': r'フローリング', 'ウォークイン収納': r'ウォークイン'}
 MAC_SITES = ['goo']
 ROTATE = ("HOME'S", 'at home')
 READ = {}   # このとき最後まで読めたサイトと区 {サイト: {区, ...}}。読めなかった区の部屋は前回の一覧から残す
@@ -322,6 +328,20 @@ POS = re.compile(r'リフォーム済|リノベーション済|リノベ済|後�
 NEG = re.compile(r'(?:リフォーム|リノベ)[^、。 ]{0,8}(?:物件|マンション)[^、。 ]{0,4}多数|マンション オーナー|相談可|当社に|お任せ|売買|建築|店舗|会社|一戸建て|リフォーム対応|お願いできますか|暮らしたい')
 
 
+def reform_text(t):
+    """リフォーム・リノベ済みと読める記載を抜き出す。なければ ''。"""
+    rf = ''
+    for h in re.finditer(r'.{0,30}(?:リフォーム|リノベ).{0,40}', t):
+        s = h.group(0)
+        if POS.search(s) and not NEG.search(s):
+            p = POS.search(s)
+            a = max([s.rfind(c, 0, p.start() + 1) for c in '、,/／。 '] + [-1]) + 1
+            b = [i for i in (s.find(c, p.end()) for c in '、。／') if i > 0]
+            rf = re.split(r' (?:契約|周辺|物件|入居|取引)', s[a:min(b) if b else None])[0].strip(' 、,/／')[:50]
+            break
+    return rf
+
+
 def detail(url):
     """詳細ページから竣工年月とリフォーム・リノベの記載を読む。読めなければ ym=None。"""
     d = get(url)
@@ -332,15 +352,7 @@ def detail(url):
     t = re.sub(r'\s+', ' ', d.get_text(' '))
     m = re.search(r'築年月?\s*[:：]?\s*(\d{4})年\s*(\d{1,2})月', t)
     m = m or re.search(r'築年数\s*(?:築\s*\d+\s*年|新築)[^（(]{0,6}[（(]\s*(\d{4})年\s*(\d{1,2})月', t)   # Yahoo は「築22年（2005年08月）」
-    rf = ''
-    for h in re.finditer(r'.{0,30}(?:リフォーム|リノベ).{0,40}', t):
-        s = h.group(0)
-        if POS.search(s) and not NEG.search(s):
-            p = POS.search(s)
-            a = max([s.rfind(c, 0, p.start() + 1) for c in '、,/／。 '] + [-1]) + 1
-            b = [i for i in (s.find(c, p.end()) for c in '、。／') if i > 0]
-            rf = re.split(r' (?:契約|周辺|物件|入居|取引)', s[a:min(b) if b else None])[0].strip(' 、,/／')[:50]
-            break
+    rf = reform_text(t)
     return ((int(m.group(1)), int(m.group(2))) if m else None), rf
 
 
@@ -463,6 +475,37 @@ def line_hits(hits, failed):
         parts.append('※%sは一部取得できず' % '・'.join(failed))
     parts.append('一覧: ' + LIST_URL)
     return '\n\n'.join(parts)
+
+
+def interiors(listed, limit=60):
+    """一覧の部屋の内装・設備を詳細ページから読み、it（設備）・ir（改装の記載）を付ける。一度読んだサイトは読み直さない。"""
+    old = json.load(open(INTERIOR, encoding='utf-8')) if os.path.exists(INTERIOR) else {}
+    rec, n = {}, 0
+    for x in listed:
+        r = old.get(x['k']) or dict(src=[], f=[], rf='')
+        todo = [s for s in FACILITY if s in x['ln'] and s not in r['src']]
+        if todo and n < limit:
+            n += 1
+            for s in todo:
+                d = get(x['ln'][s])
+                time.sleep(2)
+                if d is None:
+                    continue   # 読めなければ次の回にもう一度読む
+                for e in d.select('script, style, noscript, header, footer, nav, .DetailFacility__popular'):
+                    e.decompose()
+                parts = d.select(FACILITY[s])
+                if not parts:
+                    continue   # 掲載終了や作り替え。読めたことにはしない
+                t = norm(re.sub(r'\s+', ' ', ' '.join(e.get_text(' ') for e in parts)))
+                r['f'] = [k for k, p in FEATURES.items() if k in r['f'] or re.search(p, t)]
+                r['rf'] = r['rf'] or reform_text(re.sub(r'\s+', ' ', d.get_text(' ')))
+                r['src'].append(s)
+        if r['src']:
+            rec[x['k']] = r
+            x['it'], x['ir'] = r['f'], r['rf']
+    json.dump(rec, open(INTERIOR, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    log('内装を読んだ部屋 %d件（今回 %d件） / 一覧 %d件' % (len(rec), n, len(listed)))
+    return listed
 
 
 def dump_list(items, seen, verdicts=None):
@@ -712,7 +755,7 @@ def main():
     items = [(g, v[1]) for g in groups.values() for v in [verdict(g)] if v[0]]
     shown = [x for x in items if x[0]['key'] not in excl]
     json.dump(verdicts, open(VERDICTS, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    listed = dump_list(items, seen, verdicts)
+    listed = interiors(dump_list(items, seen, verdicts))
     if publish_site(listed, excl if excl_known else None):
         log('一覧ページを公開 %d件（うち読めなかったサイト・区の分として前回から残した %d件）' % (len(listed), len(listed) - len(items)))
     if write_note(shown, seen):
