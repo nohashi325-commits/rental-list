@@ -20,8 +20,9 @@ INTERIOR = os.path.join(HERE, 'interior.json')   # 詳細ページで読んだ�
 # 内装の記載を読む場所。Yahoo の「人気の特徴・設備」は、その部屋に無い設備も薄い字で並ぶので読まない
 FACILITY = {'SUUMO': '#bkdt-option', 'CHINTAI': '.c-room-detail-info', 'Yahoo': '[class^="DetailFacility"]'}
 FEATURES = {'システムキッチン': r'システムキッチン', '対面キッチン': r'対面(?:式)?キッチン|カウンターキッチン', 'コンロ3口以上': r'(?:コンロ)?[3３]口(?:以上)?(?:コンロ)?|[3３]口以上',
-            '食洗機': r'食器?洗(?:い|浄)?(?:乾燥)?機|食洗機', '追い焚き': r'追い?[焚炊だ]き|オートバス', '浴室乾燥機': r'浴室(?:換気)?乾燥', '独立洗面台': r'独立洗面|洗面所独立|洗面化粧台',
+            '食洗機': r'食器?洗(?:い|浄)?(?:乾燥)?機|食洗機', '追い焚き': r'追い?[焚炊]|追いだき|オートバス|自動お?湯(?:はり|張|沸)', '浴室乾燥機': r'浴室(?:換気)?乾燥', '独立洗面台': r'独立洗面|洗面所独立|洗面化粧台',
             '温水洗浄便座': r'温水洗浄便座|ウォシュレット', '床暖房': r'床暖房', 'フローリング': r'フローリング', 'ウォークイン収納': r'ウォークイン'}
+INTERIOR_V = 2   # 読み取り方を変えたら増やす（全部屋を読み直す）
 MAC_SITES = ['goo']
 ROTATE = ("HOME'S", 'at home')
 READ = {}   # このとき最後まで読めたサイトと区 {サイト: {区, ...}}。読めなかった区の部屋は前回の一覧から残す
@@ -477,12 +478,20 @@ def line_hits(hits, failed):
     return '\n\n'.join(parts)
 
 
+def direction(t, fac):
+    """部屋の向き（南・南西・北 など）。t は詳細ページ全体、fac は設備欄。書かれていなければ ''。"""
+    m = re.search(r'(?:向き|方位)\s*[:：]?\s*([東西南北]{1,2})(?=\s|$)', t) or re.search(r'([東西南北]{1,2})向き', fac)
+    return {'東南': '南東', '西南': '南西', '東北': '北東', '西北': '北西'}.get(m.group(1), m.group(1)) if m else ''
+
+
 def interiors(listed, limit=60):
-    """一覧の部屋の内装・設備を詳細ページから読み、it（設備）・ir（改装の記載）を付ける。一度読んだサイトは読み直さない。"""
+    """一覧の部屋の内装・設備を詳細ページから読み、it（設備）・ir（改装の記載）、dr（向き）を付ける。一度読んだサイトは読み直さない。"""
     old = json.load(open(INTERIOR, encoding='utf-8')) if os.path.exists(INTERIOR) else {}
     rec, n = {}, 0
     for x in listed:
-        r = old.get(x['k']) or dict(src=[], f=[], rf='')
+        r = old.get(x['k']) or dict(f=[], rf='')
+        if r.get('v') != INTERIOR_V:
+            r = dict(v=INTERIOR_V, src=[], f=r['f'], rf=r['rf'], dr='')
         todo = [s for s in FACILITY if s in x['ln'] and s not in r['src']]
         if todo and n < limit:
             n += 1
@@ -498,11 +507,13 @@ def interiors(listed, limit=60):
                     continue   # 掲載終了や作り替え。読めたことにはしない
                 t = norm(re.sub(r'\s+', ' ', ' '.join(e.get_text(' ') for e in parts)))
                 r['f'] = [k for k, p in FEATURES.items() if k in r['f'] or re.search(p, t)]
-                r['rf'] = r['rf'] or reform_text(re.sub(r'\s+', ' ', d.get_text(' ')))
+                whole = re.sub(r'\s+', ' ', d.get_text(' '))
+                r['rf'] = r['rf'] or reform_text(whole)
+                r['dr'] = r['dr'] or direction(norm(whole), t)
                 r['src'].append(s)
-        if r['src']:
+        if r['src'] or r['f']:
             rec[x['k']] = r
-            x['it'], x['ir'] = r['f'], r['rf']
+            x['it'], x['ir'], x['dr'] = r['f'], r['rf'], r['dr']
     json.dump(rec, open(INTERIOR, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     log('内装を読んだ部屋 %d件（今回 %d件） / 一覧 %d件' % (len(rec), n, len(listed)))
     return listed
