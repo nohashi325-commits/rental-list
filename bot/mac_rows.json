@@ -1,9 +1,9 @@
 {
-"at": "2026-12-18T12:02",
+"at": "2026-12-18T14:48",
 "status": {
 "goo": "ok"
 },
-"total": 2238,
+"total": 2331,
 "rows": [
 {
 "name": "東京都品川区西五反田２ 築48年6ヶ月 11階建",
@@ -659,6 +659,726 @@
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993081092/00286575/x06993081092.html",
 "ward": "品川区",
+"src": "goo"
+},
+{
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100542429023/169305003/x1030H100542429023.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100539137307/169305003/x1030H100539137307.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100542533345/066835007/x1030H100542533345.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100542280674/085226008/x1030H100542280674.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "アーバンフラッツ目黒本町",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100523358752/081861002/x1030H100523358752.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区東山３ 築49年1ヶ月 4階建",
+"addr": "東京都目黒区東山３",
+"st": [
+"池尻大橋駅 徒歩4分"
+],
+"age": "築49年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "59.76㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100542357475/167664001/x1030H100542357475.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町４ 築20年11ヶ月 地上3階地下1階建",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100542264891/175002012/x1030H100542264891.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町５ 築3年7ヶ月 3階建",
+"addr": "東京都目黒区目黒本町５",
+"st": [
+"武蔵小山駅 徒歩5分"
+],
+"age": "築3年",
+"rent": "21.70万円",
+"fee": "3,000円",
+"layout": "2LDK",
+"area": "52.17㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100542108556/175002016/x1030H100542108556.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ＣＡＬＭＯ５３９",
+"addr": "東京都目黒区目黒本町５",
+"st": [
+"武蔵小山駅 徒歩5分"
+],
+"age": "築3年",
+"rent": "21.70万円",
+"fee": "3,000円",
+"layout": "2LDK",
+"area": "52.17㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541707850/175002069/x1030H100541707850.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "クリオ目黒ラ・モード",
+"addr": "東京都目黒区中町１",
+"st": [
+"学芸大学駅 徒歩15分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "51.42㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541706175/168398016/x1030H100541706175.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東山レジデンス",
+"addr": "東京都目黒区東山３",
+"st": [
+"池尻大橋駅 徒歩5分"
+],
+"age": "築48年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "59.75㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541469367/081861002/x1030H100541469367.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "パラスト下目黒",
+"addr": "東京都目黒区下目黒３",
+"st": [
+"目黒駅 徒歩10分"
+],
+"age": "築31年",
+"rent": "20万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "54.18㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541592634/048768001/x1030H100541592634.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ライオンズマンション中目黒",
+"addr": "東京都目黒区青葉台１",
+"st": [
+"中目黒駅 徒歩5分"
+],
+"age": "築48年",
+"rent": "19万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "47.5㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541379263/042934000/x1030H100541379263.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町３ 築39年10ヶ月 5階建",
+"addr": "東京都目黒区目黒本町３",
+"st": [
+"武蔵小山駅 徒歩10分"
+],
+"age": "築39年",
+"rent": "14.80万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "47.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540990477/180460001/x1030H100540990477.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "グレース目黒",
+"addr": "東京都目黒区目黒本町３",
+"st": [
+"武蔵小山駅 徒歩10分"
+],
+"age": "築37年",
+"rent": "14.80万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "47.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541069190/192847001/x1030H100541069190.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ＨＪプレイス目黒通り",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩12分"
+],
+"age": "築3年",
+"rent": "19.20万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "52.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541041621/184302001/x1030H100541041621.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "シャスティーナ目黒",
+"addr": "東京都目黒区目黒本町２",
+"st": [
+"学芸大学駅 徒歩12分"
+],
+"age": "築4年",
+"rent": "22万円",
+"fee": "2,000円",
+"layout": "2LDK",
+"area": "51.31㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100541076354/001162000/x1030H100541076354.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "クリオ目黒ラ・モード",
+"addr": "東京都目黒区中町１",
+"st": [
+"学芸大学駅 徒歩15分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "51.42㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540970034/107039019/x1030H100540970034.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町３ 築37年12ヶ月 5階建",
+"addr": "東京都目黒区目黒本町３",
+"st": [
+"武蔵小山駅 徒歩10分"
+],
+"age": "築37年",
+"rent": "14.80万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "47.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540618737/176160001/x1030H100540618737.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "グレース目黒",
+"addr": "東京都目黒区目黒本町３",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築39年",
+"rent": "14.80万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "47.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540618723/081861002/x1030H100540618723.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東山レジデンス",
+"addr": "東京都目黒区東山３",
+"st": [
+"池尻大橋駅 徒歩5分"
+],
+"age": "築48年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "59.75㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540514183/179577005/x1030H100540514183.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区下目黒２ 築47年3ヶ月 9階建",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩7分"
+],
+"age": "築47年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "51.97㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540274883/144154001/x1030H100540274883.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区下目黒２ 築47年3ヶ月 9階建",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩7分"
+],
+"age": "築47年",
+"rent": "22万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "51.97㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537325618/175002012/x1030H100537325618.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中町２丁目共同住宅",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩10分"
+],
+"age": "築44年",
+"rent": "18.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "52.64㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540260064/084003014/x1030H100540260064.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中町２丁目共同住宅",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩10分"
+],
+"age": "築44年",
+"rent": "18.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "52.64㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1157748137/99021046/x01157748137.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区東山３ 築48年5ヶ月 4階建",
+"addr": "東京都目黒区東山３",
+"st": [
+"池尻大橋駅 徒歩5分"
+],
+"age": "築48年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "59.75㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540149418/183428001/x1030H100540149418.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "Ｄ Ｍａｎｏｉｒ 祐天寺",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩7分"
+],
+"age": "築2年",
+"rent": "22.80万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "49.55㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538658899/175002013/x1030H100538658899.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "Ｄ Ｍａｎｏｉｒ 祐天寺",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩7分"
+],
+"age": "築2年",
+"rent": "22.80万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "49.55㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1134840336/00272301/x01134840336.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ヒミコマンション",
+"addr": "東京都目黒区目黒本町１",
+"st": [
+"武蔵小山駅 徒歩14分"
+],
+"age": "築46年",
+"rent": "22.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "65.12㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538480398/062459000/x1030H100538480398.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ＨＪ ＰＬＡＣＥ 目黒通り",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"不動前駅 徒歩10分"
+],
+"age": "築3年",
+"rent": "19.20万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "52.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538370248/062459013/x1030H100538370248.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区駒場１ 築44年10ヶ月 6階建",
+"addr": "東京都目黒区駒場１",
+"st": [
+"神泉駅 徒歩6分"
+],
+"age": "築44年",
+"rent": "18.50万円",
+"fee": "5,000円",
+"layout": "3LDK",
+"area": "55.93㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537625994/175556001/x1030H100537625994.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ラフィネ学芸大学（ラフィネガクゲイダイガク）",
+"addr": "東京都目黒区中央町１",
+"st": [
+"学芸大学駅 徒歩10分"
+],
+"age": "築24年",
+"rent": "18.10万円",
+"fee": "4,000円",
+"layout": "3LDK",
+"area": "67㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537442096/155269002/x1030H100537442096.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ハイネス目黒",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩7分"
+],
+"age": "築47年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "51.97㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100536881887/139497001/x1030H100536881887.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町４ 築20年11ヶ月 3階建",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100536893468/083652004/x1030H100536893468.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町４ 築20年11ヶ月 3階建",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100535092702/169305001/x1030H100535092702.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区中町１ 築23年11ヶ月 5階建",
+"addr": "東京都目黒区中町１",
+"st": [
+"学芸大学駅 徒歩15分"
+],
+"age": "築23年",
+"rent": "23万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "51.42㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100534328221/169305001/x1030H100534328221.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ＨＪ ＰＬＡＣＥ ＭＥＧＵＲＯ",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩9分"
+],
+"age": "築5年",
+"rent": "18.80万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "47.91㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100530917997/071816497/x1030H100530917997.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町１ 築10年4ヶ月 3階建",
+"addr": "東京都目黒区目黒本町１",
+"st": [
+"学芸大学駅 徒歩12分"
+],
+"age": "築10年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "56.38㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100527617243/175236001/x1030H100527617243.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中目黒４丁目一戸建",
+"addr": "東京都目黒区中目黒４",
+"st": [
+"中目黒駅 徒歩16分"
+],
+"age": "築59年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "3LDK",
+"area": "51.7㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100524263076/124045002/x1030H100524263076.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ｌｅｓ ｌｉｅｎｓ",
+"addr": "東京都目黒区下目黒４",
+"st": [
+"目黒駅 徒歩16分"
+],
+"age": "築1年",
+"rent": "21万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "59.2㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100479762487/071816102/x1030H100479762487.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "学芸大ハイツ",
+"addr": "東京都目黒区五本木３",
+"st": [
+"学芸大学駅 徒歩4分"
+],
+"age": "築55年",
+"rent": "19.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "53㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100386543510/070755000/x1030H100386543510.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中目黒４丁目戸建て",
+"addr": "東京都目黒区中目黒４丁目",
+"st": [
+"中目黒駅 徒歩16分"
+],
+"age": "築59年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "3LDK",
+"area": "51.7㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6992012626/00140626/x06992012626.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "アジュール目黒本町（アジュールメグロホンチョウ）",
+"addr": "東京都目黒区目黒本町１丁目",
+"st": [
+"学芸大学駅 徒歩12分"
+],
+"age": "築10年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "56.38㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1162562133/00263710/x01162562133.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ハウス大橋",
+"addr": "東京都目黒区大橋１丁目",
+"st": [
+"池尻大橋駅 徒歩6分"
+],
+"age": "築21年",
+"rent": "20万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "62.43㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6973250219/00105259/x06973250219.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ラ・エスペランサ・レイ",
+"addr": "東京都目黒区上目黒５丁目",
+"st": [
+"祐天寺駅 徒歩10分"
+],
+"age": "築35年",
+"rent": "17.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "47㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6964681287/00340535/x06964681287.html",
+"ward": "目黒区",
 "src": "goo"
 },
 {
