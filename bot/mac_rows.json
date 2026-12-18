@@ -1,9 +1,9 @@
 {
-"at": "2026-12-18T14:48",
+"at": "2026-12-18T22:03",
 "status": {
 "goo": "ok"
 },
-"total": 2331,
+"total": 1907,
 "rows": [
 {
 "name": "東京都品川区西五反田２ 築48年6ヶ月 11階建",
@@ -4819,70 +4819,6 @@
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/1132615328/00266305/x01132615328.html",
 "ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "シティコープ豊洲",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩11分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100542445765/100883031/x1030H100542445765.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩9分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "2LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100524081067/130977001/x1030H100524081067.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩10分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100520203620/138663003/x1030H100520203620.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１丁目 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１丁目",
-"st": [
-"豊洲駅 徒歩11分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/4/13108/1521280056361/152128/x41521280056361.html",
-"ward": "江東区",
 "src": "goo"
 }
 ]
