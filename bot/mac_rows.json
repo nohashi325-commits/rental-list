@@ -1,9 +1,9 @@
 {
-"at": "2026-12-21T17:48",
+"at": "2026-12-21T22:21",
 "status": {
 "goo": "ok"
 },
-"total": 2408,
+"total": 2226,
 "rows": [
 {
 "name": "小山３丁目 スリーエスコーポ",
@@ -610,198 +610,6 @@
 "area": "50㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100526725340/071816059/x1030H100526725340.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "コリーヌ洗足",
-"addr": "東京都品川区小山７",
-"st": [
-"洗足駅 徒歩5分"
-],
-"age": "築24年",
-"rent": "23万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "64.59㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100507022026/075709000/x1030H100507022026.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "コリーヌ洗足",
-"addr": "東京都品川区小山７",
-"st": [
-"洗足駅 徒歩5分"
-],
-"age": "築24年",
-"rent": "23万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "64.59㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1153788729/00107464/x01153788729.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "ヴィラゾン",
-"addr": "東京都品川区上大崎３",
-"st": [
-"目黒駅 徒歩3分"
-],
-"age": "築45年",
-"rent": "23万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "58.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100505497969/002301000/x1030H100505497969.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "東京都品川区南品川４ 築39年10ヶ月 5階建",
-"addr": "東京都品川区南品川４",
-"st": [
-"大井町駅 徒歩10分"
-],
-"age": "築39年",
-"rent": "18.50万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "65.5㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100481458602/176160001/x1030H100481458602.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "第二大盛マンション",
-"addr": "東京都品川区上大崎２",
-"st": [
-"目黒駅 徒歩7分"
-],
-"age": "築62年",
-"rent": "17.50万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "53.24㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H100398612432/183527001/x1030H100398612432.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "五反田ガーデンハイツ",
-"addr": "東京都品川区西五反田７",
-"st": [
-"五反田駅 徒歩9分"
-],
-"age": "築46年",
-"rent": "17.80万円",
-"fee": "0円",
-"layout": "3DK",
-"area": "59.43㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13109/030H000002258579/065039000/x1030H000002258579.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "東京都品川区東品川３丁目 築43年5ヶ月 4階建",
-"addr": "東京都品川区東品川３丁目",
-"st": [
-"新馬場駅 徒歩6分"
-],
-"age": "築43年",
-"rent": "15万円",
-"fee": "0円",
-"layout": "3LDK",
-"area": "60.32㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1132831637/00277527/x01132831637.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "カペラⅨ",
-"addr": "東京都品川区荏原２丁目",
-"st": [
-"戸越銀座駅 徒歩7分"
-],
-"age": "築3年",
-"rent": "18.80万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "47.36㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1131125739/00284442/x01131125739.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "朝日西五反田マンション",
-"addr": "東京都品川区西五反田２丁目",
-"st": [
-"五反田駅 徒歩5分"
-],
-"age": "築48年",
-"rent": "20万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "48.9㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1149588237/00273636/x01149588237.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "東京都品川区東品川３丁目 築1年10ヶ月 14階建",
-"addr": "東京都品川区東品川３丁目",
-"st": [
-"品川シーサイド駅 徒歩7分"
-],
-"age": "築1年",
-"rent": "22.70万円",
-"fee": "20,000円",
-"layout": "2LDK",
-"area": "50.4㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/1137941836/00261345/x01137941836.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "ライオンズマンション北品川第二",
-"addr": "東京都品川区北品川１丁目",
-"st": [
-"北品川駅 徒歩5分"
-],
-"age": "築42年",
-"rent": "15.50万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "57.37㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993022543/00511920/x06993022543.html",
-"ward": "品川区",
-"src": "goo"
-},
-{
-"name": "秀和五反田駅前レジデンス",
-"addr": "東京都品川区西五反田１丁目",
-"st": [
-"五反田駅 徒歩1分"
-],
-"age": "築47年",
-"rent": "22万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "48.5㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13109/6993081092/00286575/x06993081092.html",
 "ward": "品川区",
 "src": "goo"
 },
@@ -4758,38 +4566,6 @@
 "src": "goo"
 },
 {
-"name": "世田谷区三宿２丁目テラスハウス",
-"addr": "東京都世田谷区三宿２",
-"st": [
-"池ノ上駅 徒歩10分"
-],
-"age": "築15年",
-"rent": "19.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "60.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100528563313/124045002/x1030H100528563313.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "ヴェール下北沢",
-"addr": "東京都世田谷区北沢４",
-"st": [
-"下北沢駅 徒歩9分"
-],
-"age": "新築",
-"rent": "22.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "54.42㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100524662049/137623006/x1030H100524662049.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
 "name": "マンション池尻グリーンパーク",
 "addr": "東京都世田谷区下馬２",
 "st": [
@@ -4930,38 +4706,6 @@
 "area": "71.92㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100542445765/100883031/x1030H100542445765.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩9分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "2LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100524081067/130977001/x1030H100524081067.html",
-"ward": "江東区",
-"src": "goo"
-},
-{
-"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
-"addr": "東京都江東区豊洲１",
-"st": [
-"豊洲駅 徒歩10分"
-],
-"age": "築45年",
-"rent": "22.40万円",
-"fee": "16,000円",
-"layout": "3LDK",
-"area": "71.92㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100520203620/138663003/x1030H100520203620.html",
 "ward": "江東区",
 "src": "goo"
 }
