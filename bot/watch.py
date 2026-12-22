@@ -40,6 +40,7 @@ UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 
 RENT_MAX = 23.0       # 万円（管理費を含まない）
 AREA_MIN = 45.0       # ㎡
+RECHECK_DAYS, RECHECK_MAX = 7, 12   # 改装の記載がなくて落とした部屋を読み直す間隔（日）と、1回に読み直す数
 REFORM_AGE = 30       # 築この年数以上はリフォーム・リノベの記載がある部屋だけ残す
 OLD_AGE = 47          # 築この年数以上は旧耐震として詳細を見ずに除外
 
@@ -325,8 +326,8 @@ def walk(st):
     return min(v) if v else None
 
 
-POS = re.compile(r'リフォーム済|リノベーション済|リノベ済|後渡|リフォーム[：:]|リフォーム中|リフォーム予定|リフォーム履歴|リノベーション履歴|\d{4}年.{0,12}(?:リフォーム|リノベ)|[、,]\s*リノベーション|内装リフォーム|リフォームで|フルリノベ')
-NEG = re.compile(r'(?:リフォーム|リノベ)[^、。 ]{0,8}(?:物件|マンション)[^、。 ]{0,4}多数|マンション オーナー|相談可|当社に|お任せ|売買|建築|店舗|会社|一戸建て|リフォーム対応|お願いできますか|暮らしたい')
+POS = re.compile(r'リフォーム済|リノベーション済|リノベ済|後渡|リフォーム[：:]|リフォーム中|リフォーム予定|(?:リフォーム|リノベーション)履歴(?!\s*(?:[-－ー]|$))|\d{4}年.{0,12}(?:リフォーム|リノベ)|[、,]\s*リノベーション|内装リフォーム|リフォームで|フルリノベ')
+NEG = re.compile(r'(?:リフォーム|リノベ)[^、。 ]{0,8}(?:物件|マンション)[^、。 ]{0,4}多数|マンション オーナー|相談可|当社に|お任せ|売買|建築|店舗|会社|一戸建て|リフォーム対応|お願いできますか|暮らしたい|レトロ物件|が好き')
 
 
 def reform_text(t):
@@ -394,6 +395,28 @@ def qualify(rows):
             for s, us in g['links'].items():
                 o['links'].setdefault(s, []).extend(us)
     return groups
+
+
+def fixed_term(rows):
+    """同じ部屋の掲載の過半数が定期借家と書いている部屋の rest_key。書き忘れた1件だけを見て残さないため。
+    定期借家かどうかが一覧に出る SUUMO と HOME'S の掲載だけで数える。"""
+    cnt = {}
+    for r in rows:
+        if r['src'] in ('SUUMO', "HOME'S"):
+            for k in qualify([dict(r, teiki=False)]):
+                cnt.setdefault(tuple(rest_key(k)), {})[r['url']] = r['teiki']
+    return {k for k, c in cnt.items() if sum(c.values()) * 2 > len(c)}
+
+
+def inherited(g, groups, verdicts):
+    """値下げで key が変わった部屋に、値下げ前の改装の記録を引き継ぐ。
+    区・町・丁目・広さが同じで、値下げ幅が5%以内、かつ元の掲載が消えているときだけ（別の部屋と取り違えないため）。"""
+    p = g['key'].split('|')
+    for o, v in verdicts.items():
+        q = o.split('|')
+        if v[0] and '改装: ' in v[1] and o not in groups and q[:3] == p[:3] and q[4] == p[4] and float(q[3]) * .95 <= g['rent'] <= float(q[3]):
+            return [True, v[1] if '値下げ前' in v[1] else v[1] + '（値下げ前の掲載の記載）']
+    return None
 
 
 def rest_key(k):
@@ -714,10 +737,15 @@ def main():
     seen = json.load(open(SEEN, encoding='utf-8')) if os.path.exists(SEEN) else {}
     verdicts = json.load(open(VERDICTS, encoding='utf-8')) if os.path.exists(VERDICTS) else {}
 
+    today, fixed = datetime.date.today().isoformat(), fixed_term(rows)
+
     def verdict(g):
-        if g['key'] not in verdicts:
-            verdicts[g['key']] = list(judge(g))
-        return verdicts[g['key']]
+        k = g['key']
+        if tuple(rest_key(k)) in fixed:
+            verdicts[k] = [False, '定期借家']
+        elif k not in verdicts or verdicts[k][1] == '定期借家':
+            verdicts[k] = inherited(g, groups, verdicts) or list(judge(g)) + [today]
+        return verdicts[k]
 
     log('取得 %d件 / 条件内 %d件 / 状態 %s' % (len(rows), len(groups), status))
     if mode == '--init' or not seen:
@@ -743,6 +771,22 @@ def main():
         seen[g['key']] = datetime.datetime.now().isoformat(timespec='minutes')  # 判定済みは条件外でも次回以降は見ない。新着順に使う
         if ok:
             hits.append((g, note))
+    # 前に「改装の記載なし」で落とした部屋を読み直す（載せる会社や日によって記載が変わり、値下げで別の部屋に見えることもある）
+    old = [g for k, g in groups.items() if k in verdicts and not verdicts[k][0] and verdicts[k][1] != '定期借家' and tuple(rest_key(k)) not in fixed
+           and g['ages'] and REFORM_AGE <= min(g['ages']) < OLD_AGE]
+    due = lambda g: (verdicts[g['key']] + [''])[2]
+    limit = (datetime.date.today() - datetime.timedelta(days=RECHECK_DAYS)).isoformat()
+    n = 0
+    for g in sorted(old, key=due) if mode != '--list' else []:
+        v = inherited(g, groups, verdicts)
+        if not v and due(g) <= limit and n < RECHECK_MAX:
+            v, n = list(judge(g)) + [today], n + 1
+        if v:
+            verdicts[g['key']] = v
+            if v[0]:
+                seen[g['key']] = datetime.datetime.now().isoformat(timespec='minutes')
+                hits.append((g, v[1]))
+    log('改装の記載を読み直した部屋 %d件 / 定期借家の掲載が過半数で外した部屋 %d件' % (n, sum(tuple(rest_key(k)) in fixed for k in groups)))
     excl = exclusions()
     excl_known = excl is not None
     excl = excl or set()
