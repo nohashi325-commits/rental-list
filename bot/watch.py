@@ -767,7 +767,7 @@ def main():
     new = [g for k, g in groups.items() if k not in seen]
     hits = []
     for g in new if mode != '--list' else []:
-        ok, note = verdict(g)
+        ok, note = verdict(g)[:2]
         seen[g['key']] = datetime.datetime.now().isoformat(timespec='minutes')  # 判定済みは条件外でも次回以降は見ない。新着順に使う
         if ok:
             hits.append((g, note))
