@@ -1,9 +1,9 @@
 {
-"at": "2026-12-27T13:11",
+"at": "2026-12-27T15:30",
 "status": {
 "goo": "ok"
 },
-"total": 1990,
+"total": 1026,
 "rows": [
 {
 "name": "カペラＩＸ",
@@ -1378,6 +1378,342 @@
 "area": "59.75㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540514183/179577005/x1030H100540514183.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区東山３ 築48年5ヶ月 4階建",
+"addr": "東京都目黒区東山３",
+"st": [
+"池尻大橋駅 徒歩5分"
+],
+"age": "築48年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "59.75㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540337279/114665004/x1030H100540337279.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区下目黒２ 築47年3ヶ月 9階建",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩7分"
+],
+"age": "築47年",
+"rent": "21万円",
+"fee": "10,000円",
+"layout": "3DK",
+"area": "51.97㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540274883/144154001/x1030H100540274883.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区下目黒２ 築47年3ヶ月 9階建",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩7分"
+],
+"age": "築47年",
+"rent": "21万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "51.97㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537325618/175002012/x1030H100537325618.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中町２丁目共同住宅",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩10分"
+],
+"age": "築44年",
+"rent": "18.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "52.64㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100540260064/084003014/x1030H100540260064.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中町２丁目共同住宅",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩10分"
+],
+"age": "築44年",
+"rent": "18.50万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "52.64㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1157748137/99021046/x01157748137.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "大橋１丁目貸家",
+"addr": "東京都目黒区大橋１",
+"st": [
+"池尻大橋駅 徒歩6分"
+],
+"age": "築21年",
+"rent": "20万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "62.43㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538855084/179833002/x1030H100538855084.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "Ｄ Ｍａｎｏｉｒ 祐天寺",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩7分"
+],
+"age": "築2年",
+"rent": "22.80万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "49.55㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538658899/175002013/x1030H100538658899.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "Ｄ Ｍａｎｏｉｒ 祐天寺",
+"addr": "東京都目黒区中町２",
+"st": [
+"祐天寺駅 徒歩7分"
+],
+"age": "築2年",
+"rent": "22.80万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "49.55㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1134840336/00272301/x01134840336.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ヒミコマンション",
+"addr": "東京都目黒区目黒本町１",
+"st": [
+"武蔵小山駅 徒歩14分"
+],
+"age": "築46年",
+"rent": "22.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "65.12㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100538480398/062459000/x1030H100538480398.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ラフィネ学芸大学（ラフィネガクゲイダイガク）",
+"addr": "東京都目黒区中央町１",
+"st": [
+"学芸大学駅 徒歩10分"
+],
+"age": "築24年",
+"rent": "18.10万円",
+"fee": "4,000円",
+"layout": "3LDK",
+"area": "67㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100537442096/155269002/x1030H100537442096.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ＨＪ ＰＬＡＣＥ目黒通り",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩9分"
+],
+"age": "築3年",
+"rent": "19.20万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "52.58㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100534237026/081861002/x1030H100534237026.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ＨＪ ＰＬＡＣＥ ＭＥＧＵＲＯ",
+"addr": "東京都目黒区下目黒２",
+"st": [
+"目黒駅 徒歩9分"
+],
+"age": "築5年",
+"rent": "18.80万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "47.91㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100530917997/071816497/x1030H100530917997.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中目黒４丁目一戸建",
+"addr": "東京都目黒区中目黒４",
+"st": [
+"中目黒駅 徒歩16分"
+],
+"age": "築59年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "3LDK",
+"area": "51.7㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100524263076/124045002/x1030H100524263076.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町４ 築20年11ヶ月 地上3階地下1階建",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100523309970/180460001/x1030H100523309970.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町４ 築20年11ヶ月 地上3階地下1階建",
+"addr": "東京都目黒区目黒本町４",
+"st": [
+"武蔵小山駅 徒歩12分"
+],
+"age": "築20年",
+"rent": "21.50万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "58.32㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/1145301839/00013605/x01145301839.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ｌｅｓ ｌｉｅｎｓ",
+"addr": "東京都目黒区下目黒４",
+"st": [
+"目黒駅 徒歩16分"
+],
+"age": "築1年",
+"rent": "21万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "59.2㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100479762487/071816102/x1030H100479762487.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "学芸大ハイツ",
+"addr": "東京都目黒区五本木３",
+"st": [
+"学芸大学駅 徒歩4分"
+],
+"age": "築55年",
+"rent": "19.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "53㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13110/030H100386543510/070755000/x1030H100386543510.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "東京都目黒区目黒本町５丁目 築39年12ヶ月 2階建",
+"addr": "東京都目黒区目黒本町５丁目",
+"st": [
+"武蔵小山駅 徒歩6分"
+],
+"age": "築39年",
+"rent": "18.65万円",
+"fee": "0円",
+"layout": "3DK",
+"area": "70.24㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6981560092/00041875/x06981560092.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "中目黒４丁目戸建て",
+"addr": "東京都目黒区中目黒４丁目",
+"st": [
+"中目黒駅 徒歩16分"
+],
+"age": "築59年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "3LDK",
+"area": "51.7㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6992012626/00140626/x06992012626.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ラ・エスペランサ・レイ",
+"addr": "東京都目黒区上目黒５丁目",
+"st": [
+"祐天寺駅 徒歩10分"
+],
+"age": "築35年",
+"rent": "17.50万円",
+"fee": "5,000円",
+"layout": "2LDK",
+"area": "47㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6964681287/00340535/x06964681287.html",
+"ward": "目黒区",
+"src": "goo"
+},
+{
+"name": "ｌｅｓ ｌｉｅｎｓ",
+"addr": "東京都目黒区下目黒４丁目",
+"st": [
+"不動前駅 徒歩13分"
+],
+"age": "新築",
+"rent": "21万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "59.2㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13110/6990875006/00107608/x06990875006.html",
 "ward": "目黒区",
 "src": "goo"
 },
@@ -4194,310 +4530,6 @@
 "area": "52.15㎡",
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/4/13112/1446970067695/144697/x41446970067695.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "Ｋファイブ",
-"addr": "東京都世田谷区北沢５",
-"st": [
-"笹塚駅 徒歩8分"
-],
-"age": "築9年",
-"rent": "22万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "53.32㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100544092689/080423003/x1030H100544092689.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "メルヴェーユ代沢",
-"addr": "東京都世田谷区代沢２",
-"st": [
-"池ノ上駅 徒歩2分"
-],
-"age": "築2年",
-"rent": "23万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "52.15㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100543686851/178251005/x1030H100543686851.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "メルヴェーユ代沢",
-"addr": "東京都世田谷区代沢２",
-"st": [
-"池ノ上駅 徒歩2分"
-],
-"age": "築2年",
-"rent": "23万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "52.33㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100542158936/175002033/x1030H100542158936.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区代沢５ 築36年4ヶ月 2階建",
-"addr": "東京都世田谷区代沢５",
-"st": [
-"下北沢駅 徒歩8分"
-],
-"age": "築36年",
-"rent": "21万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "69.56㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100543672765/114665004/x1030H100543672765.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "プラムハイツ",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"学芸大学駅 徒歩14分"
-],
-"age": "築36年",
-"rent": "15.50万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "45㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100543223058/175002017/x1030H100543223058.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "クレスト井村",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"祐天寺駅 徒歩16分"
-],
-"age": "築35年",
-"rent": "20.30万円",
-"fee": "0円",
-"layout": "2SLDK",
-"area": "58.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100542703413/184197001/x1030H100542703413.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "コートウィスタリア",
-"addr": "東京都世田谷区北沢１",
-"st": [
-"下北沢駅 徒歩10分"
-],
-"age": "築37年",
-"rent": "19.80万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "50.22㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100541567492/182449001/x1030H100541567492.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区北沢１ 築37年9ヶ月 5階建",
-"addr": "東京都世田谷区北沢１",
-"st": [
-"下北沢駅 徒歩10分"
-],
-"age": "築37年",
-"rent": "20万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "50.22㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100541237668/191621001/x1030H100541237668.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区代沢２ 築2年7ヶ月 2階建",
-"addr": "東京都世田谷区代沢２",
-"st": [
-"池ノ上駅 徒歩2分"
-],
-"age": "築2年",
-"rent": "23万円",
-"fee": "5,000円",
-"layout": "2LDK",
-"area": "52.15㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100540011142/174505001/x1030H100540011142.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区北沢１ 築37年9ヶ月 5階建",
-"addr": "東京都世田谷区北沢１",
-"st": [
-"池ノ上駅 徒歩2分"
-],
-"age": "築37年",
-"rent": "19.80万円",
-"fee": "10,000円",
-"layout": "2LDK",
-"area": "50.22㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100539365136/088947009/x1030H100539365136.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "ＣＲＥＡＬ三軒茶屋",
-"addr": "東京都世田谷区代沢４",
-"st": [
-"三軒茶屋駅 徒歩13分"
-],
-"age": "築5年",
-"rent": "22.50万円",
-"fee": "12,000円",
-"layout": "2LDK",
-"area": "54.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100538553279/184197001/x1030H100538553279.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区下馬４ 築36年10ヶ月 3階建",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"学芸大学駅 徒歩13分"
-],
-"age": "築36年",
-"rent": "15.50万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "45㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100537865120/169305003/x1030H100537865120.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区下馬４ 築52年11ヶ月 2階建",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"祐天寺駅 徒歩15分"
-],
-"age": "築52年",
-"rent": "20万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "58.52㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100533381740/154865001/x1030H100533381740.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "世田谷区三宿２丁目テラスハウス",
-"addr": "東京都世田谷区三宿２",
-"st": [
-"池ノ上駅 徒歩10分"
-],
-"age": "築15年",
-"rent": "19.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "60.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100528563313/124045002/x1030H100528563313.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "ヴェール下北沢",
-"addr": "東京都世田谷区北沢４",
-"st": [
-"下北沢駅 徒歩9分"
-],
-"age": "新築",
-"rent": "22.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "54.42㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100524662049/137623006/x1030H100524662049.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "マンション池尻グリーンパーク",
-"addr": "東京都世田谷区下馬２",
-"st": [
-"三軒茶屋駅 徒歩12分"
-],
-"age": "築56年",
-"rent": "23万円",
-"fee": "10,000円",
-"layout": "3DK",
-"area": "51.9㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100514018857/004807006/x1030H100514018857.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区下馬４ 築35年4ヶ月 3階建",
-"addr": "東京都世田谷区下馬４",
-"st": [
-"三軒茶屋駅 徒歩15分"
-],
-"age": "築35年",
-"rent": "20.30万円",
-"fee": "0円",
-"layout": "2SLDK",
-"area": "58.58㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100513441572/137155001/x1030H100513441572.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "東京都世田谷区三宿２ 築15年10ヶ月 3階建",
-"addr": "東京都世田谷区三宿２",
-"st": [
-"池ノ上駅 徒歩9分"
-],
-"age": "築15年",
-"rent": "19.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "60.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/1/13112/030H100483132386/188034001/x1030H100483132386.html",
-"ward": "世田谷区",
-"src": "goo"
-},
-{
-"name": "三宿２丁目テラスハウス",
-"addr": "東京都世田谷区三宿２丁目",
-"st": [
-"池ノ上駅 徒歩10分"
-],
-"age": "築15年",
-"rent": "19.80万円",
-"fee": "0円",
-"layout": "2LDK",
-"area": "60.51㎡",
-"teiki": false,
-"url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/6990674137/00140626/x06990674137.html",
 "ward": "世田谷区",
 "src": "goo"
 }
