@@ -1,9 +1,9 @@
 {
-"at": "2026-12-28T01:21",
+"at": "2026-12-28T09:37",
 "status": {
 "goo": "ok"
 },
-"total": 1919,
+"total": 2099,
 "rows": [
 {
 "name": "カペラＩＸ",
@@ -3494,6 +3494,646 @@
 "src": "goo"
 },
 {
+"name": "明優ビル",
+"addr": "東京都新宿区大久保１",
+"st": [
+"新大久保駅 徒歩5分"
+],
+"age": "築50年",
+"rent": "22万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "50㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539719117/176229001/x1030H100539719117.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァンヴェール新宿",
+"addr": "東京都新宿区大久保１",
+"st": [
+"東新宿駅 徒歩1分"
+],
+"age": "築48年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "47.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539250641/192915001/x1030H100539250641.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区須賀町 築58年12ヶ月 地上5階地下1階建",
+"addr": "東京都新宿区須賀町",
+"st": [
+"四谷三丁目駅 徒歩10分"
+],
+"age": "築58年",
+"rent": "11.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "46.45㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539223829/193261001/x1030H100539223829.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァン＊ヴェ一ル新宿",
+"addr": "東京都新宿区大久保１",
+"st": [
+"東新宿駅 徒歩1分"
+],
+"age": "築48年",
+"rent": "18.20万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "47.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539143315/177341001/x1030H100539143315.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァン？ヴェ一ル新宿",
+"addr": "東京都新宿区大久保１",
+"st": [
+"東新宿駅 徒歩1分"
+],
+"age": "築48年",
+"rent": "18.20万円",
+"fee": "8,000円",
+"layout": "2LDK",
+"area": "47.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100539143608/188561001/x1030H100539143608.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.4㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538869721/149891011/x1030H100538869721.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.3㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538797782/188857001/x1030H100538797782.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.3㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538967239/150806001/x1030H100538967239.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22.50万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "51.3㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538825001/152509025/x1030H100538825001.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "22万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.4㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100531335231/191707001/x1030H100531335231.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "朝日新大久保マンション",
+"addr": "東京都新宿区百人町１",
+"st": [
+"新大久保駅 徒歩3分"
+],
+"age": "築49年",
+"rent": "19.80万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "73.71㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100538804058/149891011/x1030H100538804058.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァン・ヴェール新宿",
+"addr": "東京都新宿区大久保１",
+"st": [
+"東新宿駅 徒歩3分"
+],
+"age": "築48年",
+"rent": "22万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "47.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100537871076/191707001/x1030H100537871076.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "新宿セントビラ永谷",
+"addr": "東京都新宿区西新宿４",
+"st": [
+"西新宿五丁目駅 徒歩11分"
+],
+"age": "築46年",
+"rent": "20万円",
+"fee": "20,000円",
+"layout": "2LDK",
+"area": "63㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100537127806/175867001/x1030H100537127806.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "フォレストマンション",
+"addr": "東京都新宿区西新宿４",
+"st": [
+"初台駅 徒歩4分"
+],
+"age": "築41年",
+"rent": "16.60万円",
+"fee": "7,000円",
+"layout": "2LDK",
+"area": "52.42㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100535740774/044320000/x1030H100535740774.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "Ｋ．ステートハウス四谷",
+"addr": "東京都新宿区若葉３",
+"st": [
+"信濃町駅 徒歩9分"
+],
+"age": "築59年",
+"rent": "20万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "69.5㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100535210827/150806001/x1030H100535210827.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "Ｋ．ステートハウス四谷",
+"addr": "東京都新宿区若葉３",
+"st": [
+"信濃町駅 徒歩9分"
+],
+"age": "築59年",
+"rent": "20万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "69.5㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/1109048637/00160832/x01109048637.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム市ヶ谷",
+"addr": "東京都新宿区南山伏町",
+"st": [
+"牛込神楽坂駅 徒歩4分"
+],
+"age": "築43年",
+"rent": "19.50万円",
+"fee": "13,000円",
+"layout": "2LDK",
+"area": "53.64㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100532979835/081861002/x1030H100532979835.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "飯田橋第一パークファミリア",
+"addr": "東京都新宿区新小川町",
+"st": [
+"飯田橋駅 徒歩10分"
+],
+"age": "築47年",
+"rent": "23万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "54.6㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100531985162/071816101/x1030H100531985162.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイホーム本陣",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築46年",
+"rent": "22万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "56.4㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100531707796/193221001/x1030H100531707796.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ハイネスロフティ",
+"addr": "東京都新宿区西新宿４",
+"st": [
+"都庁前駅 徒歩6分"
+],
+"age": "築47年",
+"rent": "23万円",
+"fee": "10,000円",
+"layout": "3LDK",
+"area": "62.7㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100531418183/145486001/x1030H100531418183.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "原町いずみハイム",
+"addr": "東京都新宿区原町１",
+"st": [
+"牛込柳町駅 徒歩3分"
+],
+"age": "築55年",
+"rent": "17.80万円",
+"fee": "3,000円",
+"layout": "2LDK",
+"area": "61㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100523106058/006222000/x1030H100523106058.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "内山邸",
+"addr": "東京都新宿区大久保２",
+"st": [
+"東新宿駅 徒歩9分"
+],
+"age": "築57年",
+"rent": "18万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "51.06㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100522492850/103854007/x1030H100522492850.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "内山邸",
+"addr": "東京都新宿区大久保２",
+"st": [
+"東新宿駅 徒歩9分"
+],
+"age": "築57年",
+"rent": "18万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "51.06㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/1164938217/00162398/x01164938217.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "岩永ビル",
+"addr": "東京都新宿区百人町３",
+"st": [
+"高田馬場駅 徒歩10分"
+],
+"age": "築37年",
+"rent": "16.90万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "50.9㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100521325441/181078001/x1030H100521325441.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァンヴェール新宿",
+"addr": "東京都新宿区大久保１",
+"st": [
+"東新宿駅 徒歩1分"
+],
+"age": "築48年",
+"rent": "18万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "45.61㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100519209490/002899001/x1030H100519209490.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "グローバル四谷",
+"addr": "東京都新宿区南元町",
+"st": [
+"信濃町駅 徒歩6分"
+],
+"age": "築62年",
+"rent": "18.20万円",
+"fee": "8,000円",
+"layout": "4DK",
+"area": "74.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100512864031/114679001/x1030H100512864031.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "コーポ松原",
+"addr": "東京都新宿区矢来町",
+"st": [
+"神楽坂駅 徒歩1分"
+],
+"age": "築45年",
+"rent": "23万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "47.49㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100508684197/071816101/x1030H100508684197.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "グリーンヒル新宿",
+"addr": "東京都新宿区新宿７",
+"st": [
+"東新宿駅 徒歩5分"
+],
+"age": "築57年",
+"rent": "21.70万円",
+"fee": "13,000円",
+"layout": "2LDK",
+"area": "63.8㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100500847935/176758001/x1030H100500847935.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "サンパティーク新大久保",
+"addr": "東京都新宿区大久保２",
+"st": [
+"新大久保駅 徒歩4分"
+],
+"age": "築34年",
+"rent": "21万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "61.9㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100496805595/088909002/x1030H100496805595.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ストーク新宿",
+"addr": "東京都新宿区西新宿６",
+"st": [
+"西新宿駅 徒歩6分"
+],
+"age": "築47年",
+"rent": "19万円",
+"fee": "15,000円",
+"layout": "3LDK",
+"area": "62㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100386265455/146914001/x1030H100386265455.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "左内坂ハイム",
+"addr": "東京都新宿区市谷左内町",
+"st": [
+"市ケ谷駅 徒歩4分"
+],
+"age": "築54年",
+"rent": "23万円",
+"fee": "7,000円",
+"layout": "2LDK",
+"area": "53.07㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13104/030H100236929981/162043001/x1030H100236929981.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区新宿６丁目 築33年12ヶ月 地上3階地下1階建",
+"addr": "東京都新宿区新宿６丁目",
+"st": [
+"東新宿駅 徒歩3分"
+],
+"age": "築33年",
+"rent": "23万円",
+"fee": "0円",
+"layout": "3K",
+"area": "46.28㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/1065975184/00260054/x01065975184.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区百人町２丁目 築43年2ヶ月 10階建",
+"addr": "東京都新宿区百人町２丁目",
+"st": [
+"新大久保駅 徒歩2分"
+],
+"age": "築43年",
+"rent": "23万円",
+"fee": "25,000円",
+"layout": "2LDK",
+"area": "45.89㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6992599328/00284077/x06992599328.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区富久町 築44年10ヶ月 14階建",
+"addr": "東京都新宿区富久町",
+"st": [
+"新宿御苑前駅 徒歩7分"
+],
+"age": "築44年",
+"rent": "20万円",
+"fee": "10,000円",
+"layout": "2LDK",
+"area": "52.8㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/1172013330/00276821/x01172013330.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "ヴァンヴェール新宿",
+"addr": "東京都新宿区大久保１丁目",
+"st": [
+"東新宿駅 徒歩1分"
+],
+"age": "築48年",
+"rent": "22万円",
+"fee": "15,000円",
+"layout": "2LDK",
+"area": "47.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6986620210/00107060/x06986620210.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区原町１丁目 築55年11ヶ月 3階建",
+"addr": "東京都新宿区原町１丁目",
+"st": [
+"牛込柳町駅 徒歩4分"
+],
+"age": "築55年",
+"rent": "17.80万円",
+"fee": "3,000円",
+"layout": "2LDK",
+"area": "61㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6991941392/00330193/x06991941392.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区新宿７丁目 築57年8ヶ月 12階建",
+"addr": "東京都新宿区新宿７丁目",
+"st": [
+"東新宿駅 徒歩5分"
+],
+"age": "築57年",
+"rent": "21.70万円",
+"fee": "13,000円",
+"layout": "2LDK",
+"area": "63.8㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6990259157/00273930/x06990259157.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区大久保１丁目 築48年5ヶ月 10階建",
+"addr": "東京都新宿区大久保１丁目",
+"st": [
+"東新宿駅 徒歩1分"
+],
+"age": "築48年",
+"rent": "18万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "45.61㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6991643595/00011180/x06991643595.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "東京都新宿区南元町 築62年6ヶ月 2階建",
+"addr": "東京都新宿区南元町",
+"st": [
+"信濃町駅 徒歩6分"
+],
+"age": "築62年",
+"rent": "18.20万円",
+"fee": "8,000円",
+"layout": "4DK",
+"area": "74.25㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6991193620/00130876/x06991193620.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
+"name": "エトワール杉本",
+"addr": "東京都新宿区若宮町",
+"st": [
+"飯田橋駅 徒歩8分"
+],
+"age": "築44年",
+"rent": "19万円",
+"fee": "0円",
+"layout": "2LDK",
+"area": "47㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/0/13104/6992616755/00330193/x06992616755.html",
+"ward": "新宿区",
+"src": "goo"
+},
+{
 "name": "プラハ東京八丁堀",
 "addr": "東京都中央区入船１丁目",
 "st": [
@@ -4195,6 +4835,54 @@
 "teiki": false,
 "url": "https://house.goo.ne.jp/rent/ap/detail/0/13112/6990674137/00140626/x06990674137.html",
 "ward": "世田谷区",
+"src": "goo"
+},
+{
+"name": "シティコープ豊洲",
+"addr": "東京都江東区豊洲１",
+"st": [
+"豊洲駅 徒歩11分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "3LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100537432246/100883035/x1030H100537432246.html",
+"ward": "江東区",
+"src": "goo"
+},
+{
+"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
+"addr": "東京都江東区豊洲１",
+"st": [
+"豊洲駅 徒歩9分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "2LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100524081067/130977001/x1030H100524081067.html",
+"ward": "江東区",
+"src": "goo"
+},
+{
+"name": "東京都江東区豊洲１ 築45年3ヶ月 14階建",
+"addr": "東京都江東区豊洲１",
+"st": [
+"豊洲駅 徒歩10分"
+],
+"age": "築45年",
+"rent": "22.40万円",
+"fee": "16,000円",
+"layout": "3LDK",
+"area": "71.92㎡",
+"teiki": false,
+"url": "https://house.goo.ne.jp/rent/ap/detail/1/13108/030H100520203620/138663003/x1030H100520203620.html",
+"ward": "江東区",
 "src": "goo"
 }
 ]
